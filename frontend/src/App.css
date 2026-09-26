@@ -4,7 +4,7 @@
 
 .App {
     min-height: 100vh;
-    background-color: #000000;
+    background-color: #FAFAF8;
 }
 
 /* Smooth scrolling for the whole page */
@@ -12,7 +12,7 @@ html {
     scroll-behavior: smooth;
 }
 
-/* Custom animations */
+/* Premium Animations */
 @keyframes fadeIn {
     from {
         opacity: 0;
@@ -55,13 +55,24 @@ html {
     }
 }
 
+@keyframes scaleIn {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
 .animate-fade-in {
     animation: fadeIn 1s ease-out;
 }
 
 /* Remove focus outlines on buttons but keep for keyboard navigation */
 button:focus-visible {
-    outline: 2px solid #00d4ff;
+    outline: 2px solid #2B4EFF;
     outline-offset: 2px;
 }
 
@@ -70,7 +81,26 @@ button,
 a,
 input,
 textarea {
-    transition-property: background-color, border-color, color, box-shadow;
+    transition-property: background-color, border-color, color, box-shadow, transform;
     transition-duration: 300ms;
-    transition-timing-function: ease;
+    transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Premium glassmorphism */
+.glass {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Selection styling */
+::selection {
+    background-color: #2B4EFF;
+    color: #FFFFFF;
+}
+
+::-moz-selection {
+    background-color: #2B4EFF;
+    color: #FFFFFF;
 }

@@ -1,26 +1,40 @@
 import React from "react";
 import "@/App.css";
 import { Navbar } from "./components/Navbar";
-import { Hero } from "./components/Hero";
-import { Services } from "./components/Services";
+import { HeroNew } from "./components/HeroNew";
+import { LogoMarquee } from "./components/LogoMarquee";
+import { ProblemSection, SolutionSection } from "./components/ProblemSolution";
 import { Team } from "./components/Team";
 import { Portfolio } from "./components/Portfolio";
 import { Contact } from "./components/Contact";
 import { Footer } from "./components/Footer";
 import { Toaster } from "./components/ui/sonner";
+import { SmoothScrollProvider } from "./components/SmoothScrollProvider";
 
 function App() {
   return (
-    <div className="App">
-      <Navbar />
-      <Hero />
-      <Services />
-      <Team />
-      <Portfolio />
-      <Contact />
-      <Footer />
-      <Toaster />
-    </div>
+    <SmoothScrollProvider>
+      <div className="App">
+        <Navbar />
+        <HeroNew />
+        <LogoMarquee />
+        <ProblemSection />
+        <div id="solution">
+          <SolutionSection />
+        </div>
+        <div id="results">
+          <Portfolio />
+        </div>
+        <div id="team">
+          <Team />
+        </div>
+        <div id="contact">
+          <Contact />
+        </div>
+        <Footer />
+        <Toaster />
+      </div>
+    </SmoothScrollProvider>
   );
 }
 
