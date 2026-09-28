@@ -21,7 +21,7 @@ export const TestimonialsSection = () => {
             background: 'rgba(184, 240, 0, 0.08)',
             border: '1px solid rgba(184, 240, 0, 0.15)'
           }}>
-            <span className="text-sm font-semibold" style={{color: '#B8F000'}}>Testimonials</span>
+            <span className="text-sm font-semibold" style={{color: '#AAFF00'}}>Testimonials</span>
           </div>
           
           <h2 className="text-4xl md:text-6xl font-black mb-6" style={{color: '#2E2E2E', fontFamily: 'Poppins, sans-serif'}}>
@@ -55,7 +55,7 @@ export const TestimonialsSection = () => {
                 boxShadow: '0 4px 20px rgba(0, 0, 0, 0.04)'
               }}
             >
-              <Quote className="w-10 h-10 mb-6" style={{color: '#2B4EFF', opacity: 0.2}} />
+              <Quote className="w-10 h-10 mb-6" style={{color: '#3D5AFE', opacity: 0.2}} />
               
               <p className="text-lg mb-8" style={{color: '#2E2E2E', lineHeight: '1.8', fontStyle: 'italic'}}>
                 "{testimonial.quote}"
@@ -66,7 +66,7 @@ export const TestimonialsSection = () => {
                   src={testimonial.image}
                   alt={testimonial.author}
                   className="w-14 h-14 rounded-full object-cover"
-                  style={{border: '2px solid #2B4EFF'}}
+                  style={{border: '2px solid #3D5AFE'}}
                 />
                 <div>
                   <div className="font-bold" style={{color: '#2E2E2E'}}>
@@ -89,7 +89,7 @@ export const TestimonialsSection = () => {
                 key={index}
                 className="w-2 h-2 rounded-full transition-all duration-300"
                 style={{
-                  backgroundColor: index === 0 ? '#2B4EFF' : '#E8E8E8'
+                  backgroundColor: index === 0 ? '#3D5AFE' : '#E8E8E8'
                 }}
               />
             ))}
@@ -112,7 +112,7 @@ export const TestimonialsSection = () => {
 
 export const ProcessSection = () => {
   return (
-    <section className="py-32 relative overflow-hidden" style={{backgroundColor: '#0A0A0A'}}>
+    <section className="py-32 relative overflow-hidden" style={{backgroundColor: '#000000'}}>
       <div className="max-w-7xl mx-auto px-6 lg:px-12">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -125,7 +125,7 @@ export const ProcessSection = () => {
             background: 'rgba(43, 78, 255, 0.1)',
             border: '1px solid rgba(43, 78, 255, 0.2)'
           }}>
-            <span className="text-sm font-semibold" style={{color: '#2B4EFF'}}>Our Process</span>
+            <span className="text-sm font-semibold" style={{color: '#3D5AFE'}}>Our Process</span>
           </div>
           
           <h2 className="text-4xl md:text-6xl font-black mb-6" style={{color: '#FFFFFF', fontFamily: 'Poppins, sans-serif'}}>
@@ -158,8 +158,8 @@ export const ProcessSection = () => {
                 background: index % 2 === 0 ? 'rgba(43, 78, 255, 0.15)' : 'rgba(184, 240, 0, 0.15)',
                 border: `1px solid ${index % 2 === 0 ? 'rgba(43, 78, 255, 0.3)' : 'rgba(184, 240, 0, 0.3)'}`
               }}>
-                <Calendar className="w-4 h-4" style={{color: index % 2 === 0 ? '#2B4EFF' : '#B8F000'}} />
-                <span className="text-sm font-semibold" style={{color: index % 2 === 0 ? '#2B4EFF' : '#B8F000'}}>
+                <Calendar className="w-4 h-4" style={{color: index % 2 === 0 ? '#3D5AFE' : '#AAFF00'}} />
+                <span className="text-sm font-semibold" style={{color: index % 2 === 0 ? '#3D5AFE' : '#AAFF00'}}>
                   {phase.month}
                 </span>
               </div>
@@ -173,7 +173,7 @@ export const ProcessSection = () => {
               <ul className="space-y-3">
                 {phase.tasks.map((task, i) => (
                   <li key={i} className="flex items-start gap-2">
-                    <CheckCircle2 className="w-5 h-5 flex-shrink-0 mt-0.5" style={{color: '#B8F000'}} />
+                    <CheckCircle2 className="w-5 h-5 flex-shrink-0 mt-0.5" style={{color: '#AAFF00'}} />
                     <span className="text-sm" style={{color: '#A8A8A8'}}>
                       {task}
                     </span>
@@ -208,7 +208,7 @@ export const ProcessSection = () => {
           <motion.button
             className="px-8 py-4 rounded-xl font-semibold text-lg transition-all duration-300"
             style={{
-              background: 'linear-gradient(135deg, #2B4EFF 0%, #1A3AE8 100%)',
+              background: 'linear-gradient(135deg, #3D5AFE 0%, #304FFE 100%)',
               color: '#FFFFFF',
               border: 'none',
               boxShadow: '0 10px 40px rgba(43, 78, 255, 0.3)'

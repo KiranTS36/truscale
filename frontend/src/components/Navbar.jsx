@@ -69,7 +69,7 @@ export const Navbar = () => {
                 <span className="group-hover:text-white transition-colors">{link.label}</span>
                 <span 
                   className="absolute -bottom-1 left-0 w-0 h-0.5 group-hover:w-full transition-all duration-300"
-                  style={{backgroundColor: '#2B4EFF'}}
+                  style={{backgroundColor: '#3D5AFE'}}
                 ></span>
               </button>
             ))}
@@ -81,7 +81,7 @@ export const Navbar = () => {
               onClick={() => scrollToSection('contact')}
               className="rounded-xl font-semibold transition-all duration-300 hover:scale-105"
               style={{
-                background: 'linear-gradient(135deg, #2B4EFF 0%, #1A3AE8 100%)',
+                background: 'linear-gradient(135deg, #3D5AFE 0%, #304FFE 100%)',
                 color: '#FFFFFF',
                 border: 'none'
               }}
@@ -128,7 +128,7 @@ export const Navbar = () => {
               onClick={() => scrollToSection('contact')}
               className="w-full rounded-xl font-semibold"
               style={{
-                background: 'linear-gradient(135deg, #2B4EFF 0%, #1A3AE8 100%)',
+                background: 'linear-gradient(135deg, #3D5AFE 0%, #304FFE 100%)',
                 color: '#FFFFFF',
                 border: 'none'
               }}

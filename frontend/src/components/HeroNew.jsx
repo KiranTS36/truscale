@@ -58,11 +58,11 @@ export const HeroNew = () => {
   };
 
   return (
-    <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden" style={{backgroundColor: '#0A0A0A'}}>
+    <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden" style={{backgroundColor: '#000000'}}>
       {/* Animated gradient orbs with parallax */}
       <motion.div 
         className="absolute top-1/4 left-1/4 w-[600px] h-[600px] rounded-full blur-3xl opacity-20"
-        style={{background: 'radial-gradient(circle, #2B4EFF 0%, transparent 70%)'}}
+        style={{background: 'radial-gradient(circle, #3D5AFE 0%, transparent 70%)'}}
         animate={{
           scale: [1, 1.2, 1],
           x: [0, 50, 0],
@@ -77,7 +77,7 @@ export const HeroNew = () => {
       
       <motion.div 
         className="absolute bottom-1/4 right-1/4 w-[500px] h-[500px] rounded-full blur-3xl opacity-20"
-        style={{background: 'radial-gradient(circle, #B8F000 0%, transparent 70%)'}}
+        style={{background: 'radial-gradient(circle, #AAFF00 0%, transparent 70%)'}}
         animate={{
           scale: [1, 1.3, 1],
           x: [0, -50, 0],
@@ -112,8 +112,8 @@ export const HeroNew = () => {
                 border: '1px solid rgba(43, 78, 255, 0.2)'
               }}
             >
-              <Zap className="w-4 h-4" style={{color: '#B8F000'}} />
-              <span className="text-sm font-semibold" style={{color: '#2B4EFF'}}>
+              <Zap className="w-4 h-4" style={{color: '#AAFF00'}} />
+              <span className="text-sm font-semibold" style={{color: '#3D5AFE'}}>
                 Operator-Led • AI-Powered
               </span>
             </motion.div>
@@ -191,7 +191,7 @@ export const HeroNew = () => {
                 size="lg"
                 className="group text-white border-0 text-lg px-8 py-6 rounded-xl font-semibold transition-all duration-300 hover:scale-105"
                 style={{
-                  background: 'linear-gradient(135deg, #2B4EFF 0%, #1A3AE8 100%)',
+                  background: 'linear-gradient(135deg, #3D5AFE 0%, #304FFE 100%)',
                   boxShadow: '0 10px 40px rgba(43, 78, 255, 0.3)'
                 }}
               >
@@ -204,8 +204,8 @@ export const HeroNew = () => {
                 variant="outline"
                 className="text-lg px-8 py-6 rounded-xl font-semibold transition-all duration-300 hover:scale-105"
                 style={{
-                  borderColor: '#B8F000',
-                  color: '#B8F000',
+                  borderColor: '#AAFF00',
+                  color: '#AAFF00',
                   background: 'transparent'
                 }}
               >
@@ -230,7 +230,7 @@ export const HeroNew = () => {
               }}
             >
               <div className="flex items-center gap-2 mb-4">
-                <Sparkles className="w-5 h-5" style={{color: '#B8F000'}} />
+                <Sparkles className="w-5 h-5" style={{color: '#AAFF00'}} />
                 <span className="font-semibold" style={{color: '#FFFFFF'}}>Free Growth Audit</span>
               </div>
               
@@ -262,7 +262,7 @@ export const HeroNew = () => {
                     type="submit"
                     className="w-full h-12 text-base font-semibold rounded-xl"
                     style={{
-                      background: 'linear-gradient(135deg, #B8F000 0%, #9ED800 100%)',
+                      background: 'linear-gradient(135deg, #AAFF00 0%, #8FD400 100%)',
                       color: '#000000'
                     }}
                   >
@@ -301,7 +301,7 @@ export const HeroNew = () => {
                   <Button
                     className="w-full h-12 text-base font-semibold rounded-xl"
                     style={{
-                      background: 'linear-gradient(135deg, #B8F000 0%, #9ED800 100%)',
+                      background: 'linear-gradient(135deg, #AAFF00 0%, #8FD400 100%)',
                       color: '#000000'
                     }}
                   >
@@ -312,7 +312,7 @@ export const HeroNew = () => {
               )}
 
               <div className="flex items-center gap-2 mt-4 pt-4" style={{borderTop: '1px solid rgba(255, 255, 255, 0.1)'}}>
-                <TrendingUp className="w-4 h-4" style={{color: '#2B4EFF'}} />
+                <TrendingUp className="w-4 h-4" style={{color: '#3D5AFE'}} />
                 <span className="text-sm" style={{color: '#6B6B6B'}}>
                   47 brands scaled in last 6 months
                 </span>
@@ -356,7 +356,7 @@ export const HeroNew = () => {
         <div className="w-6 h-10 rounded-full flex items-start justify-center p-2" style={{border: '2px solid rgba(43, 78, 255, 0.5)'}}>
           <motion.div 
             className="w-1.5 h-2 rounded-full"
-            style={{backgroundColor: '#2B4EFF'}}
+            style={{backgroundColor: '#3D5AFE'}}
             animate={{ y: [0, 16, 0] }}
             transition={{ duration: 2, repeat: Infinity }}
           />

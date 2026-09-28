@@ -6,7 +6,7 @@ import { useState } from 'react';
 
 export const ProblemSection = () => {
   return (
-    <section className="py-32 relative overflow-hidden" style={{backgroundColor: '#0A0A0A'}}>
+    <section className="py-32 relative overflow-hidden" style={{backgroundColor: '#000000'}}>
       <div className="max-w-7xl mx-auto px-6 lg:px-12">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -19,7 +19,7 @@ export const ProblemSection = () => {
             background: 'rgba(255, 255, 255, 0.05)',
             border: '1px solid rgba(255, 255, 255, 0.1)'
           }}>
-            <span className="text-sm font-semibold" style={{color: '#B8F000'}}>The Problem</span>
+            <span className="text-sm font-semibold" style={{color: '#AAFF00'}}>The Problem</span>
           </div>
           
           <h2 className="text-4xl md:text-6xl font-black mb-6" style={{color: '#FFFFFF', fontFamily: 'Poppins, sans-serif'}}>
@@ -42,7 +42,7 @@ export const ProblemSection = () => {
                 border: '1px solid rgba(255, 255, 255, 0.1)'
               }}
             >
-              <h3 className="text-2xl font-bold mb-4 group-hover:text-[#B8F000] transition-colors" style={{color: '#FFFFFF'}}>
+              <h3 className="text-2xl font-bold mb-4 group-hover:text-[#AAFF00] transition-colors" style={{color: '#FFFFFF'}}>
                 {problem.title}
               </h3>
               <p style={{color: '#A8A8A8', lineHeight: '1.7'}}>
@@ -85,7 +85,7 @@ export const SolutionSection = () => {
             background: 'rgba(43, 78, 255, 0.08)',
             border: '1px solid rgba(43, 78, 255, 0.15)'
           }}>
-            <span className="text-sm font-semibold" style={{color: '#2B4EFF'}}>The Solution</span>
+            <span className="text-sm font-semibold" style={{color: '#3D5AFE'}}>The Solution</span>
           </div>
           
           <h2 className="text-4xl md:text-6xl font-black mb-6" style={{color: '#2E2E2E', fontFamily: 'Poppins, sans-serif'}}>
@@ -109,7 +109,7 @@ export const SolutionSection = () => {
               style={{
                 background: '#FFFFFF',
                 border: '2px solid',
-                borderColor: openPillar === pillar.id ? '#2B4EFF' : '#E8E8E8',
+                borderColor: openPillar === pillar.id ? '#3D5AFE' : '#E8E8E8',
                 boxShadow: openPillar === pillar.id ? '0 10px 40px rgba(43, 78, 255, 0.1)' : '0 4px 12px rgba(0, 0, 0, 0.03)'
               }}
             >
@@ -118,7 +118,7 @@ export const SolutionSection = () => {
                 className="w-full p-8 flex items-center justify-between text-left group"
               >
                 <div className="flex-1">
-                  <h3 className="text-2xl font-bold mb-2 group-hover:text-[#2B4EFF] transition-colors" style={{color: '#2E2E2E'}}>
+                  <h3 className="text-2xl font-bold mb-2 group-hover:text-[#3D5AFE] transition-colors" style={{color: '#2E2E2E'}}>
                     {pillar.title}
                   </h3>
                   <p style={{color: '#6B6B6B'}}>
@@ -129,7 +129,7 @@ export const SolutionSection = () => {
                   animate={{ rotate: openPillar === pillar.id ? 180 : 0 }}
                   transition={{ duration: 0.3 }}
                 >
-                  <ChevronDown className="w-6 h-6" style={{color: '#2B4EFF'}} />
+                  <ChevronDown className="w-6 h-6" style={{color: '#3D5AFE'}} />
                 </motion.div>
               </button>
               

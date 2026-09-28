@@ -5,7 +5,7 @@ import { TrendingUp, ArrowUpRight } from 'lucide-react';
 
 export const ResultsSection = () => {
   return (
-    <section className="py-32 relative overflow-hidden" style={{backgroundColor: '#0A0A0A'}}>
+    <section className="py-32 relative overflow-hidden" style={{backgroundColor: '#000000'}}>
       <div className="max-w-7xl mx-auto px-6 lg:px-12">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -18,7 +18,7 @@ export const ResultsSection = () => {
             background: 'rgba(184, 240, 0, 0.1)',
             border: '1px solid rgba(184, 240, 0, 0.2)'
           }}>
-            <span className="text-sm font-semibold" style={{color: '#B8F000'}}>Our Work</span>
+            <span className="text-sm font-semibold" style={{color: '#AAFF00'}}>Our Work</span>
           </div>
           
           <h2 className="text-4xl md:text-6xl font-black mb-6" style={{color: '#FFFFFF', fontFamily: 'Poppins, sans-serif'}}>
@@ -57,7 +57,7 @@ export const ResultsSection = () => {
                 
                 {/* Category Badge */}
                 <div className="absolute top-4 left-4 px-3 py-1.5 rounded-full text-xs font-semibold" style={{
-                  backgroundColor: '#B8F000',
+                  backgroundColor: '#AAFF00',
                   color: '#000000'
                 }}>
                   {result.category}
@@ -68,7 +68,7 @@ export const ResultsSection = () => {
                   <div className="flex items-center gap-1 px-3 py-1.5 rounded-full backdrop-blur-xl" style={{
                     background: 'rgba(43, 78, 255, 0.9)',
                   }}>
-                    <TrendingUp className="w-4 h-4" style={{color: '#B8F000'}} />
+                    <TrendingUp className="w-4 h-4" style={{color: '#AAFF00'}} />
                     <span className="text-sm font-bold" style={{color: '#FFFFFF'}}>
                       {result.metric}
                     </span>
@@ -80,8 +80,8 @@ export const ResultsSection = () => {
               </div>
 
               {/* Content */}
-              <div className="p-6" style={{backgroundColor: '#141414'}}>
-                <h3 className="text-2xl font-bold mb-2 group-hover:text-[#B8F000] transition-colors" style={{color: '#FFFFFF'}}>
+              <div className="p-6" style={{backgroundColor: '#0F0F0F'}}>
+                <h3 className="text-2xl font-bold mb-2 group-hover:text-[#AAFF00] transition-colors" style={{color: '#FFFFFF'}}>
                   {result.brand}
                 </h3>
                 
@@ -108,12 +108,12 @@ export const ResultsSection = () => {
                   className="mt-4 w-full flex items-center justify-center gap-2 py-3 rounded-xl font-semibold transition-all duration-300"
                   style={{
                     border: '1px solid rgba(184, 240, 0, 0.3)',
-                    color: '#B8F000',
+                    color: '#AAFF00',
                     backgroundColor: 'transparent'
                   }}
                   whileHover={{
                     backgroundColor: 'rgba(184, 240, 0, 0.1)',
-                    borderColor: '#B8F000'
+                    borderColor: '#AAFF00'
                   }}
                 >
                   View Full Case Study

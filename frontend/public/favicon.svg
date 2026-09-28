@@ -1,9 +1,11 @@
 <svg width="32" height="32" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="iconGradient" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#2B4EFF;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#B8F000;stop-opacity:1" />
+      <stop offset="0%" style="stop-color:#3D5AFE;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#AAFF00;stop-opacity:1" />
     </linearGradient>
   </defs>
-  <path d="M30 5 L15 25 L25 25 L10 45 L12 45 M12 45 L25 28 L18 28 L32 8" stroke="url(#iconGradient)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <rect x="10" y="25" width="6" height="15" fill="#3D5AFE" rx="3"/>
+  <rect x="20" y="18" width="6" height="22" fill="#3D5AFE" rx="3"/>
+  <rect x="30" y="10" width="6" height="30" fill="#3D5AFE" rx="3"/>
 </svg>

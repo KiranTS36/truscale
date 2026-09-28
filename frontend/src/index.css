@@ -48,69 +48,69 @@ html.lenis {
 
 @layer base {
   :root {
-    /* TruScale Brand Colors - Premium Positioning */
-    --ts-blue: #2B4EFF;
-    --ts-blue-dark: #1A3AE8;
-    --ts-blue-light: #EAEEff;
-    --ts-lime: #B8F000;
-    --ts-lime-dark: #9ED800;
+    /* TruScale Exact Brand Colors */
+    --ts-blue: #3D5AFE;
+    --ts-blue-dark: #304FFE;
+    --ts-blue-light: #E8EAFF;
+    --ts-lime: #AAFF00;
+    --ts-lime-dark: #8FD400;
     
-    /* Backgrounds - Premium White */
+    /* Premium Backgrounds */
     --ts-bg-light: #FFFFFF;
-    --ts-bg-dark: #0A0A0A;
-    --ts-bg-dark-2: #141414;
+    --ts-bg-dark: #000000;
+    --ts-bg-dark-2: #0F0F0F;
     --ts-paper: #FFFFFF;
-    --ts-warm: #F7F7F7;
+    --ts-warm: #FAFAFA;
     
     /* Text Colors */
-    --ts-body: #2E2E2E;
-    --ts-sub: #6B6B6B;
-    --ts-pale: #A8A8A8;
-    --ts-line: #E8E8E8;
+    --ts-body: #1A1A1A;
+    --ts-sub: #666666;
+    --ts-pale: #999999;
+    --ts-line: #E5E5E5;
     
-    /* Shadcn Variables */
-    --background: 0 0% 98%;
-    --foreground: 0 0% 18%;
+    /* Shadcn Variables with TruScale Colors */
+    --background: 0 0% 100%;
+    --foreground: 0 0% 10%;
     --card: 0 0% 100%;
-    --card-foreground: 0 0% 18%;
+    --card-foreground: 0 0% 10%;
     --popover: 0 0% 100%;
-    --popover-foreground: 0 0% 18%;
-    --primary: 229 100% 58%;
+    --popover-foreground: 0 0% 10%;
+    --primary: 246 97% 62%;
     --primary-foreground: 0 0% 100%;
-    --secondary: 82 100% 52%;
+    --secondary: 87 100% 50%;
     --secondary-foreground: 0 0% 0%;
     --muted: 0 0% 96%;
-    --muted-foreground: 0 0% 42%;
-    --accent: 229 100% 58%;
+    --muted-foreground: 0 0% 40%;
+    --accent: 246 97% 62%;
     --accent-foreground: 0 0% 100%;
     --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 98%;
-    --border: 0 0% 89%;
-    --input: 0 0% 89%;
-    --ring: 229 100% 58%;
+    --border: 0 0% 90%;
+    --input: 0 0% 90%;
+    --ring: 246 97% 62%;
     --radius: 0.5rem;
   }
 
   .dark {
-    --background: 0 0% 4%;
+    --background: 0 0% 0%;
     --foreground: 0 0% 98%;
-    --card: 0 0% 8%;
+    --card: 0 0% 6%;
     --card-foreground: 0 0% 98%;
-    --popover: 0 0% 4%;
+    --popover: 0 0% 0%;
     --popover-foreground: 0 0% 98%;
-    --primary: 229 100% 58%;
+    --primary: 246 97% 62%;
     --primary-foreground: 0 0% 100%;
-    --secondary: 82 100% 52%;
+    --secondary: 87 100% 50%;
     --secondary-foreground: 0 0% 0%;
-    --muted: 0 0% 15%;
-    --muted-foreground: 0 0% 64%;
-    --accent: 229 100% 58%;
+    --muted: 0 0% 12%;
+    --muted-foreground: 0 0% 60%;
+    --accent: 246 97% 62%;
     --accent-foreground: 0 0% 100%;
     --destructive: 0 63% 31%;
     --destructive-foreground: 0 0% 98%;
-    --border: 0 0% 15%;
-    --input: 0 0% 15%;
-    --ring: 229 100% 58%;
+    --border: 0 0% 12%;
+    --input: 0 0% 12%;
+    --ring: 246 97% 62%;
   }
 }
 
@@ -219,40 +219,40 @@ html.lenis {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: var(--ts-blue);
+  background: #3D5AFE;
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: var(--ts-blue-dark);
+  background: #304FFE;
 }
 
-/* Focus States */
+/* Focus States with TruScale Blue */
 button:focus-visible,
 a:focus-visible,
 input:focus-visible,
 textarea:focus-visible {
-  outline: 2px solid var(--ts-blue);
+  outline: 2px solid #3D5AFE;
   outline-offset: 2px;
 }
 
-/* Text Gradients */
+/* Text Gradients with TruScale Brand Colors */
 .gradient-text-blue {
-  background: linear-gradient(135deg, var(--ts-blue) 0%, var(--ts-blue-dark) 100%);
+  background: linear-gradient(135deg, #3D5AFE 0%, #304FFE 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
 }
 
 .gradient-text-lime {
-  background: linear-gradient(135deg, var(--ts-lime) 0%, var(--ts-lime-dark) 100%);
+  background: linear-gradient(135deg, #AAFF00 0%, #8FD400 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
 }
 
 .gradient-text-multi {
-  background: linear-gradient(135deg, var(--ts-blue) 0%, var(--ts-lime) 100%);
+  background: linear-gradient(135deg, #3D5AFE 0%, #AAFF00 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;

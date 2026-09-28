@@ -7,7 +7,7 @@ export const LogoMarquee = () => {
   const logos = [...clientLogos, ...clientLogos];
 
   return (
-    <section className="py-20 overflow-hidden" style={{backgroundColor: '#141414'}}>
+    <section className="py-20 overflow-hidden" style={{backgroundColor: '#0F0F0F'}}>
       <div className="mb-12 text-center">
         <motion.p 
           initial={{ opacity: 0, y: 20 }}
@@ -52,8 +52,8 @@ export const LogoMarquee = () => {
         </div>
 
         {/* Gradient overlays */}
-        <div className="absolute left-0 top-0 bottom-0 w-32 bg-gradient-to-r from-[#141414] to-transparent pointer-events-none" />
-        <div className="absolute right-0 top-0 bottom-0 w-32 bg-gradient-to-l from-[#141414] to-transparent pointer-events-none" />
+        <div className="absolute left-0 top-0 bottom-0 w-32 bg-gradient-to-r from-[#0F0F0F] to-transparent pointer-events-none" />
+        <div className="absolute right-0 top-0 bottom-0 w-32 bg-gradient-to-l from-[#0F0F0F] to-transparent pointer-events-none" />
       </div>
     </section>
   );
