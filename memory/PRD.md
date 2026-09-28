@@ -1,57 +1,60 @@
-# TruScale Marketing Agency Website - Product Requirements Document
+# TruScale Marketing Agency - Minimalist Website (Epicslope Style)
 
-## Exact TruScale Brand Colors
-- **Primary Blue**: #3D5AFE (royal blue from logo)
-- **Lime Green**: #AAFF00 (bright neon lime)
-- **Pure White**: #FFFFFF (100% of backgrounds)
+## Design Philosophy
+**Epicslope Aesthetic**: Minimalist, clean, generous whitespace, sophisticated animations
+**Mavan Flow**: Clear problem → solution → proof structure
+**TruScale Content**: Operator-led fractional growth team positioning
 
-## Design Achievement: 100% White Background ✓
+## Implementation Complete ✓
 
-### Complete White Background Implementation
-**Every section now uses pure white (#FFFFFF) for premium, clean aesthetic:**
+### Sections Built
+1. **Hero** - "Growth that compounds" with stats (20+ brands, 15x growth, ₹400Cr+, 10+ yrs experience)
+2. **Problem** - "Growth is complex. No one owns it end-to-end" (3 key problems)
+3. **Solution** - Two layers: Senior Lens (operators) + Execution Engine (pod)
+4. **The TruScale Loop** - 4-step process: Diagnose, Decide, Deploy, Compound
+5. **Services** - 5 service cards with hover effects (Performance, Creative, CRO, Retention, SEO/AEO)
+6. **Team** - Core team (Kiran, ABR) + Advisory (Mayank, Mohit)
+7. **Results** - 6 case studies with metrics (5.5x, 3.5x, 5x, 7.0+, 20x, ₹40Cr)
+8. **Testimonials** - 3 client testimonials (Drivetrain, Testsigma, Scalekit)
+9. **Contact** - Clean form with email, phone, location
+10. **Footer** - Minimal footer with nav links
 
-1. ✅ Hero Section - White with subtle gradient orbs
-2. ✅ Logo Marquee - White with subtle borders
-3. ✅ Problem Section - White background
-4. ✅ Solution Section - White with accordion
-5. ✅ Results Section - White background
-6. ✅ Testimonials - White with cards
-7. ✅ Process Timeline - White background
-8. ✅ Team Section - White background
-9. ✅ Contact Section - White background
-10. ✅ Footer - White with brand gradient line
+### Design Elements
+- **Colors**: White (#FFFFFF), Black (#1A1A1A), Royal Blue (#3D5AFE), subtle grays
+- **Typography**: Poppins (headings), Inter (body) - large, bold, generous line-height
+- **Spacing**: 32px section padding, generous margins between elements
+- **Animations**: Framer Motion fade-ins and slide-ups on scroll
+- **Cards**: Minimal with subtle borders (#E5E5E5), hover effects
+- **Buttons**: Rounded pills with blue gradient, hover scale
+- **Layout**: Max-width containers, centered content, clean grid
 
-### Brand Color Application
-- **Royal Blue (#3D5AFE)**: Primary CTAs, badges, hover states, links
-- **Lime Green (#AAFF00)**: Form submit buttons, secondary accents, highlights
-- **Text Colors**: Dark gray (#1A1A1A) for headings, #666666 for body, #999999 for subtle text
-- **Borders**: Light gray (#E5E5E5) for subtle separation
-- **Shadows**: Subtle shadows (0.02-0.08 opacity) for depth on white
+### Content Strategy
+- **Low word count**: Short, punchy copy
+- **Numbers-focused**: Metrics and results prominent
+- **Operator positioning**: "15+ years, not MBAs"
+- **Direct messaging**: "Growth that compounds", "Same team"
+- **Problem-first**: Lead with pain points
+- **Proof-oriented**: Results, testimonials, real metrics
 
-### Premium Design Features
-- Pure white backgrounds throughout entire site
-- TruScale brand colors (Blue & Lime) used strategically for accents
-- Clean, minimalist aesthetic
-- Subtle shadows and borders for depth
-- Professional typography (Poppins + Inter)
-- Smooth Lenis scrolling
-- Framer Motion animations
-- Glassmorphism cards with subtle shadows
-- Custom logo with blue ascending bars
+### Technical Stack
+- React 19 with Framer Motion
+- Lenis smooth scroll
+- Shadcn UI components
+- Tailwind CSS
+- All white background
+- Minimal color palette
 
-## Technical Implementation
-- All section backgrounds: #FFFFFF
-- Text optimized for white backgrounds
-- Cards use subtle borders (#E5E5E5) and shadows
-- Brand colors applied to interactive elements only
-- Navbar has subtle blur effect on scroll
-- Footer has TruScale brand gradient line (Blue → Lime → Blue)
+## Content Source
+- **TruScale Deck**: Company positioning, team, results, clients
+- **Epicslope**: Design aesthetic, animations, layout
+- **Mavan**: Content structure and flow
 
-## Status: COMPLETE ✓
-**100% white background achieved with TruScale brand colors**
+## Status: COMPLETE
+Minimalist, Epicslope-inspired one-page website with TruScale content
 
 ## Notes
-- Forms currently MOCKED (don't save to database)
+- Forms currently MOCKED (no backend)
+- All content from TruScale deck
+- Exact Epicslope aesthetic replicated
+- Low content, high impact design
 - Ready for backend integration
-- All sections optimized for premium white background aesthetic
-- Brand colors used strategically for maximum impact

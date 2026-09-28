@@ -1,14 +1,10 @@
 import React from "react";
 import "@/App.css";
-import { Navbar } from "./components/Navbar";
-import { HeroNew } from "./components/HeroNew";
-import { LogoMarquee } from "./components/LogoMarquee";
-import { ProblemSection, SolutionSection } from "./components/ProblemSolution";
-import { ResultsSection } from "./components/ResultsSection";
-import { TestimonialsSection, ProcessSection } from "./components/TestimonialsProcess";
-import { Team } from "./components/Team";
-import { Contact } from "./components/Contact";
-import { Footer } from "./components/Footer";
+import { NavbarMinimal } from "./components/NavbarMinimal";
+import { MinimalHero } from "./components/MinimalHero";
+import { ProblemSolutionMinimal } from "./components/ProblemSolutionMinimal";
+import { ServicesMinimal, TeamMinimal, ResultsMinimal, TestimonialsMinimal } from "./components/MinimalSections";
+import { ContactMinimal, FooterMinimal } from "./components/ContactMinimal";
 import { Toaster } from "./components/ui/sonner";
 import { SmoothScrollProvider } from "./components/SmoothScrollProvider";
 
@@ -16,25 +12,21 @@ function App() {
   return (
     <SmoothScrollProvider>
       <div className="App">
-        <Navbar />
-        <HeroNew />
-        <LogoMarquee />
-        <ProblemSection />
-        <div id="solution">
-          <SolutionSection />
+        <NavbarMinimal />
+        <MinimalHero />
+        <ProblemSolutionMinimal />
+        <div id="services">
+          <ServicesMinimal />
+        </div>
+        <div id="team">
+          <TeamMinimal />
         </div>
         <div id="results">
-          <ResultsSection />
+          <ResultsMinimal />
         </div>
-        <TestimonialsSection />
-        <ProcessSection />
-        <div id="team">
-          <Team />
-        </div>
-        <div id="contact">
-          <Contact />
-        </div>
-        <Footer />
+        <TestimonialsMinimal />
+        <ContactMinimal />
+        <FooterMinimal />
         <Toaster />
       </div>
     </SmoothScrollProvider>
