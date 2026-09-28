@@ -1,62 +1,79 @@
 # TruScale - Minimalist Growth Agency Website
 
-## Complete Implementation ✓
+## Original Problem Statement
+Create a single-page marketing agency website for TruScale with an Awwwards-level aesthetic. Visual rhythm and motion are inspired by Epicslope Partners; content structure follows Mavan: Intro, Problem, Positioning, Who We Are, What We Do, How We Do, Services, Team, Clients, Results, Testimonials, Contact.
 
-### All Features Delivered
-1. ✅ **Epicslope Minimalist Aesthetic** - Clean white backgrounds, large typography, generous whitespace
-2. ✅ **Real Client Logos** - 15+ D2C/B2B brand logos in animated marquee
-3. ✅ **Backend Integration** - Contact form connected to MongoDB
-4. ✅ **Analytics Tracking** - Event tracking system for form submissions and page views
-5. ✅ **TruScale Content** - All content from deck (team, results, services, testimonials)
-6. ✅ **Framer Motion Animations** - Scroll reveals, fade-ins, smooth transitions
+## User Choices
+- Pure white background (#FFFFFF)
+- Royal Blue (#3D5AFE) and Lime Green (#AAFF00)
+- Minimal, low-word content rather than pitch-deck-heavy copy
+- Poppins/Inter typography and premium Epicslope-like layout rhythm
+- Team section inspired by Mavan's /our-team/
+- Services section inspired by Epicslope's interactive service list
+- Contact form submissions stored in MongoDB
+- Analytics for page views, scroll depth, and form submission events
 
-### Sections Implemented
-1. **Hero** - "Growth that compounds" with 4 key stats
-2. **Client Logos Marquee** - 15 real brand logos (Zavya, Propelld, Axten, Karta, etc.)
-3. **Problem** - 3 core pain points (vendors, strategy, execution)
-4. **Solution** - Two-layer approach (Senior Lens + Execution Engine)
-5. **TruScale Loop** - 4-step process (Diagnose, Decide, Deploy, Compound)
-6. **Services** - 5 service cards with hover effects
-7. **Team** - Core team (Kiran, ABR) + Advisory (Mayank, Mohit)
-8. **Results** - 6 case studies with real metrics
-9. **Testimonials** - 3 client testimonials
-10. **Contact** - Working form with backend integration
-11. **Footer** - Minimal footer with navigation
+## Current Implementation
+### Frontend
+- React 19 + TailwindCSS + Framer Motion + Lenis smooth scrolling
+- Premium left-aligned hero with stats and layered visual card
+- Mavan-style content flow with redesigned narrative sections
+- Epicslope-inspired interactive Services list with expanding rows and sticky preview card
+- Mavan-inspired Team section with Leadership/Advisory filters and profile drawer
+- Client logo marquee using supplied brand logo files
+- Results and Testimonials sections with premium cards
+- Contact form with success/error toast states
+- Analytics helper writes to MongoDB, pushes GA4-ready `dataLayer` events, and captures PostHog events when available
+- Responsive layouts tested at mobile, tablet, and desktop widths
 
-### Backend APIs
-- `POST /api/contact/submit` - Save contact leads to MongoDB
-- `GET /api/contact/leads` - Retrieve all leads (admin)
-- `POST /api/contact/analytics` - Track analytics events
+### Backend
+- FastAPI + Motor/MongoDB
+- `POST /api/contact/submit` stores contact leads
+- `POST /api/contact/analytics` stores marketing events
+- Public lead-listing endpoint removed until admin authentication exists
+- Backend `.env` is loaded before route imports to prevent startup failures
 
-### Technical Stack
-- **Frontend**: React 19, Framer Motion, Lenis smooth scroll, Shadcn UI
-- **Backend**: FastAPI with MongoDB (Motor async driver)
-- **Design**: Epicslope-inspired minimalism
-- **Colors**: White (#FFFFFF), Black (#1A1A1A), Royal Blue (#3D5AFE)
-- **Typography**: Poppins (headings), Inter (body)
+### Data/Content
+- Real client logos from `/app/frontend/public/logos`
+- Team names/backgrounds from existing TruScale content
+- Team photos are placeholder/stock imagery pending real photos from user
+- Services and results use concise Mavan-style copy
 
-### Content Source
-- TruScale Deck (team, results, positioning)
-- Epicslope (design aesthetic)
-- Mavan (content structure)
-- Real client logos (15 brands)
+## Verification Completed
+- `yarn build` passes
+- Backend pytest suite passes: 11/11
+- Testing agent passed frontend + backend E2E: 100% success
+- Contact form E2E confirmed with successful MongoDB lead persistence
+- Analytics endpoint confirmed for page view, scroll depth, and form success events
+- Team filters, profile drawer interactions, Services interactions, mobile menu, and nav scrolling passed
+- Responsive checks passed at 390px, 768px, and 1366px
 
-### Database Collections
-- `contact_leads` - Stores all contact form submissions
-- `analytics_events` - Tracks user interactions and events
+## Files of Reference
+- `/app/frontend/src/App.js`
+- `/app/frontend/src/components/MinimalHero.jsx`
+- `/app/frontend/src/components/ContentSections.jsx`
+- `/app/frontend/src/components/ServicesEpicslope.jsx`
+- `/app/frontend/src/components/TeamMavan.jsx`
+- `/app/frontend/src/components/ContactMinimal.jsx`
+- `/app/frontend/src/data/truscale-mock.js`
+- `/app/frontend/src/lib/analytics.js`
+- `/app/backend/routes/contact.py`
+- `/app/backend/models/contact.py`
+- `/app/backend/tests/test_contact_api.py`
+- `/app/backend/tests/test_contact_models.py`
+- `/app/design_guidelines.json`
+- `/app/test_reports/iteration_1.json`
 
-## Status: PRODUCTION READY ✓
+## Backlog
+### P0
+- Replace placeholder team portraits with real team photos when supplied
 
-All requested features implemented:
-✅ Real client logos
-✅ Backend integration
-✅ Analytics tracking
-✅ Minimalist Epicslope aesthetic
-✅ TruScale content and positioning
+### P1
+- Add admin authentication and a private leads dashboard
+- Add email notification on new contact lead
+- Add GA4 Measurement ID or confirm PostHog as the primary analytics destination
 
-## Next Steps (Optional Enhancements)
-- Email notifications on form submission
-- Admin dashboard to view leads
-- Google Analytics integration
-- Team photos (when available)
-- More detailed analytics (scroll depth, time on page)
+### P2
+- Add case-study detail pages or modal views
+- Add more detailed analytics reporting for time-on-section and CTA clicks
+- Add CMS-driven content editing for services, team, and results
