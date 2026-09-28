@@ -5,6 +5,9 @@ import { Input } from './ui/input';
 import { Textarea } from './ui/textarea';
 import { ArrowRight, Mail, Phone, MapPin } from 'lucide-react';
 import { toast } from 'sonner';
+import axios from 'axios';
+
+const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
 
 export const ContactMinimal = () => {
   const [formData, setFormData] = useState({
@@ -13,12 +16,37 @@ export const ContactMinimal = () => {
     company: '',
     message: ''
   });
+  const [isSubmitting, setIsSubmitting] = useState(false);
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    console.log('Form submitted:', formData);
-    toast.success('Message sent! We will get back to you soon.');
-    setFormData({ name: '', email: '', company: '', message: '' });
+    setIsSubmitting(true);
+    
+    try {
+      // Track form submission event
+      await axios.post(`${BACKEND_URL}/api/contact/analytics`, {
+        event_type: 'form_submit',
+        page: window.location.pathname,
+        data: { form: 'contact', company: formData.company }
+      });
+
+      // Submit contact form
+      const response = await axios.post(`${BACKEND_URL}/api/contact/submit`, formData);
+      
+      if (response.data.success) {
+        toast.success('Message sent!', {
+          description: response.data.message
+        });
+        setFormData({ name: '', email: '', company: '', message: '' });
+      }
+    } catch (error) {
+      console.error('Form submission error:', error);
+      toast.error('Failed to send message', {
+        description: 'Please try again or email us directly.'
+      });
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   return (
@@ -107,13 +135,14 @@ export const ContactMinimal = () => {
             <Button
               type="submit"
               size="lg"
+              disabled={isSubmitting}
               className="w-full md:w-auto text-white border-0 text-base px-8 py-6 rounded-full font-medium transition-all duration-300 hover:scale-105 group"
               style={{
                 background: '#3D5AFE',
                 boxShadow: '0 4px 20px rgba(61, 90, 254, 0.2)'
               }}
             >
-              Send message
+              {isSubmitting ? 'Sending...' : 'Send message'}
               <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </Button>
           </form>

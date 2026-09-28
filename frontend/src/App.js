@@ -2,6 +2,7 @@ import React from "react";
 import "@/App.css";
 import { NavbarMinimal } from "./components/NavbarMinimal";
 import { MinimalHero } from "./components/MinimalHero";
+import { ClientLogos } from "./components/ClientLogos";
 import { ProblemSolutionMinimal } from "./components/ProblemSolutionMinimal";
 import { ServicesMinimal, TeamMinimal, ResultsMinimal, TestimonialsMinimal } from "./components/MinimalSections";
 import { ContactMinimal, FooterMinimal } from "./components/ContactMinimal";
@@ -14,6 +15,7 @@ function App() {
       <div className="App">
         <NavbarMinimal />
         <MinimalHero />
+        <ClientLogos />
         <ProblemSolutionMinimal />
         <div id="services">
           <ServicesMinimal />

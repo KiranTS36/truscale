@@ -10,6 +10,9 @@ from typing import List
 import uuid
 from datetime import datetime, timezone
 
+# Import routes
+from routes.contact import router as contact_router
+
 
 ROOT_DIR = Path(__file__).parent
 load_dotenv(ROOT_DIR / '.env')
@@ -66,8 +69,9 @@ async def get_status_checks():
     
     return status_checks
 
-# Include the router in the main app
+# Include routers
 app.include_router(api_router)
+app.include_router(contact_router)
 
 app.add_middleware(
     CORSMiddleware,
