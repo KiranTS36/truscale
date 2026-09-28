@@ -58,10 +58,10 @@ export const HeroNew = () => {
   };
 
   return (
-    <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden" style={{backgroundColor: '#000000'}}>
-      {/* Animated gradient orbs with parallax */}
+    <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden" style={{backgroundColor: '#FFFFFF'}}>
+      {/* Animated gradient orbs with parallax - very subtle on white */}
       <motion.div 
-        className="absolute top-1/4 left-1/4 w-[600px] h-[600px] rounded-full blur-3xl opacity-20"
+        className="absolute top-1/4 left-1/4 w-[600px] h-[600px] rounded-full blur-3xl opacity-5"
         style={{background: 'radial-gradient(circle, #3D5AFE 0%, transparent 70%)'}}
         animate={{
           scale: [1, 1.2, 1],
@@ -76,7 +76,7 @@ export const HeroNew = () => {
       />
       
       <motion.div 
-        className="absolute bottom-1/4 right-1/4 w-[500px] h-[500px] rounded-full blur-3xl opacity-20"
+        className="absolute bottom-1/4 right-1/4 w-[500px] h-[500px] rounded-full blur-3xl opacity-5"
         style={{background: 'radial-gradient(circle, #AAFF00 0%, transparent 70%)'}}
         animate={{
           scale: [1, 1.3, 1],
@@ -91,9 +91,9 @@ export const HeroNew = () => {
         }}
       />
 
-      {/* Grid pattern */}
-      <div className="absolute inset-0 opacity-[0.03]" style={{
-        backgroundImage: `linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px)`,
+      {/* Subtle Grid pattern */}
+      <div className="absolute inset-0 opacity-[0.02]" style={{
+        backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(0, 0, 0, 0.05) 1px, transparent 1px)`,
         backgroundSize: '50px 50px'
       }}></div>
 
@@ -108,11 +108,11 @@ export const HeroNew = () => {
               transition={{ duration: 0.5 }}
               className="inline-flex items-center gap-2 px-4 py-2 rounded-full"
               style={{
-                background: 'linear-gradient(135deg, rgba(43, 78, 255, 0.1) 0%, rgba(184, 240, 0, 0.1) 100%)',
-                border: '1px solid rgba(43, 78, 255, 0.2)'
+                background: 'rgba(43, 78, 255, 0.08)',
+                border: '1px solid rgba(43, 78, 255, 0.15)'
               }}
             >
-              <Zap className="w-4 h-4" style={{color: '#AAFF00'}} />
+              <Zap className="w-4 h-4" style={{color: '#3D5AFE'}} />
               <span className="text-sm font-semibold" style={{color: '#3D5AFE'}}>
                 Operator-Led • AI-Powered
               </span>
@@ -132,7 +132,7 @@ export const HeroNew = () => {
                     animate="visible"
                     variants={wordVariants}
                     className="inline-block mr-4"
-                    style={{color: '#FFFFFF', perspective: '1000px'}}
+                    style={{color: '#1A1A1A', perspective: '1000px'}}
                   >
                     {word}
                   </motion.span>
@@ -164,7 +164,7 @@ export const HeroNew = () => {
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 1.5, duration: 0.8 }}
               className="text-xl md:text-2xl leading-relaxed"
-              style={{color: '#A8A8A8'}}
+              style={{color: '#666666'}}
             >
               {heroData.subtitle}
             </motion.p>
@@ -175,7 +175,7 @@ export const HeroNew = () => {
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 1.7, duration: 0.8 }}
               className="text-lg"
-              style={{color: '#6B6B6B'}}
+              style={{color: '#999999'}}
             >
               {heroData.description}
             </motion.p>
@@ -224,21 +224,21 @@ export const HeroNew = () => {
             <div 
               className="p-8 rounded-2xl backdrop-blur-xl"
               style={{
-                background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.02) 100%)',
-                border: '1px solid rgba(255, 255, 255, 0.1)',
-                boxShadow: '0 20px 60px rgba(0, 0, 0, 0.5)'
+                background: '#FFFFFF',
+                border: '2px solid #E5E5E5',
+                boxShadow: '0 20px 60px rgba(0, 0, 0, 0.08)'
               }}
             >
               <div className="flex items-center gap-2 mb-4">
                 <Sparkles className="w-5 h-5" style={{color: '#AAFF00'}} />
-                <span className="font-semibold" style={{color: '#FFFFFF'}}>Free Growth Audit</span>
+                <span className="font-semibold" style={{color: '#1A1A1A'}}>Free Growth Audit</span>
               </div>
               
-              <h3 className="text-2xl font-bold mb-2" style={{color: '#FFFFFF'}}>
+              <h3 className="text-2xl font-bold mb-2" style={{color: '#1A1A1A'}}>
                 Get your $5K audit. Free.
               </h3>
               
-              <p className="mb-6" style={{color: '#A8A8A8'}}>
+              <p className="mb-6" style={{color: '#666666'}}>
                 We'll audit your entire funnel and show you exactly where you're leaving money on the table.
               </p>
 
@@ -252,7 +252,7 @@ export const HeroNew = () => {
                     required
                     className="h-12 text-base rounded-xl"
                     style={{
-                      backgroundColor: 'rgba(255, 255, 255, 0.05)',
+                      backgroundColor: 'rgba(0, 0, 0, 0.02)',
                       borderColor: 'rgba(255, 255, 255, 0.1)',
                       color: '#FFFFFF'
                     }}
@@ -281,7 +281,7 @@ export const HeroNew = () => {
                     placeholder="Company name"
                     className="h-12 text-base rounded-xl"
                     style={{
-                      backgroundColor: 'rgba(255, 255, 255, 0.05)',
+                      backgroundColor: 'rgba(0, 0, 0, 0.02)',
                       borderColor: 'rgba(255, 255, 255, 0.1)',
                       color: '#FFFFFF'
                     }}
@@ -292,7 +292,7 @@ export const HeroNew = () => {
                     placeholder="Monthly revenue"
                     className="h-12 text-base rounded-xl"
                     style={{
-                      backgroundColor: 'rgba(255, 255, 255, 0.05)',
+                      backgroundColor: 'rgba(0, 0, 0, 0.02)',
                       borderColor: 'rgba(255, 255, 255, 0.1)',
                       color: '#FFFFFF'
                     }}

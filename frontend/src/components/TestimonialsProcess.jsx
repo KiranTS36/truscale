@@ -112,7 +112,7 @@ export const TestimonialsSection = () => {
 
 export const ProcessSection = () => {
   return (
-    <section className="py-32 relative overflow-hidden" style={{backgroundColor: '#000000'}}>
+    <section className="py-32 relative overflow-hidden" style={{backgroundColor: '#FFFFFF'}}>
       <div className="max-w-7xl mx-auto px-6 lg:px-12">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -128,12 +128,12 @@ export const ProcessSection = () => {
             <span className="text-sm font-semibold" style={{color: '#3D5AFE'}}>Our Process</span>
           </div>
           
-          <h2 className="text-4xl md:text-6xl font-black mb-6" style={{color: '#FFFFFF', fontFamily: 'Poppins, sans-serif'}}>
+          <h2 className="text-4xl md:text-6xl font-black mb-6" style={{color: '#1A1A1A', fontFamily: 'Poppins, sans-serif'}}>
             Your 6-month
             <span className="gradient-text-multi"> growth journey</span>
           </h2>
           
-          <p className="text-xl max-w-3xl mx-auto" style={{color: '#A8A8A8'}}>
+          <p className="text-xl max-w-3xl mx-auto" style={{color: '#666666'}}>
             Predictable. Repeatable. Scalable. Here's exactly what happens.
           </p>
         </motion.div>
@@ -149,8 +149,8 @@ export const ProcessSection = () => {
               transition={{ delay: index * 0.15, duration: 0.6 }}
               className="relative p-8 rounded-2xl group hover:scale-105 transition-all duration-300"
               style={{
-                background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.02) 100%)',
-                border: '1px solid rgba(255, 255, 255, 0.1)'
+                background: 'linear-gradient(135deg, rgba(0, 0, 0, 0.02) 0%, rgba(0, 0, 0, 0.01) 100%)',
+                border: '1px solid #E5E5E5'
               }}
             >
               {/* Month Badge */}
@@ -165,7 +165,7 @@ export const ProcessSection = () => {
               </div>
 
               {/* Title */}
-              <h3 className="text-2xl font-bold mb-4" style={{color: '#FFFFFF'}}>
+              <h3 className="text-2xl font-bold mb-4" style={{color: '#1A1A1A'}}>
                 {phase.title}
               </h3>
 
@@ -174,7 +174,7 @@ export const ProcessSection = () => {
                 {phase.tasks.map((task, i) => (
                   <li key={i} className="flex items-start gap-2">
                     <CheckCircle2 className="w-5 h-5 flex-shrink-0 mt-0.5" style={{color: '#AAFF00'}} />
-                    <span className="text-sm" style={{color: '#A8A8A8'}}>
+                    <span className="text-sm" style={{color: '#666666'}}>
                       {task}
                     </span>
                   </li>
@@ -202,14 +202,14 @@ export const ProcessSection = () => {
           transition={{ delay: 0.6, duration: 0.8 }}
           className="text-center mt-16"
         >
-          <p className="text-xl mb-6" style={{color: '#A8A8A8'}}>
+          <p className="text-xl mb-6" style={{color: '#666666'}}>
             Ready to get started?
           </p>
           <motion.button
             className="px-8 py-4 rounded-xl font-semibold text-lg transition-all duration-300"
             style={{
               background: 'linear-gradient(135deg, #3D5AFE 0%, #304FFE 100%)',
-              color: '#FFFFFF',
+              color: '#1A1A1A',
               border: 'none',
               boxShadow: '0 10px 40px rgba(43, 78, 255, 0.3)'
             }}

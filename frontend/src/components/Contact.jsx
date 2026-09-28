@@ -47,7 +47,7 @@ export const Contact = () => {
   };
 
   return (
-    <section id="contact" className="relative py-32 bg-black overflow-hidden">
+    <section id="contact" className="relative py-32 overflow-hidden" style={{backgroundColor: '#FFFFFF'}}>
       {/* Background Elements */}
       <div className="absolute inset-0 opacity-10">
         <div className="absolute inset-0" style={{
@@ -66,10 +66,10 @@ export const Contact = () => {
             <span className="text-cyan-400 text-sm font-medium">Get In Touch</span>
           </div>
           <h2 className="text-4xl md:text-6xl font-bold">
-            <span className="text-white">Let's Start </span>
+            <span className="text-gray-900">Let's Start </span>
             <span className="bg-gradient-to-r from-cyan-400 to-lime-400 bg-clip-text text-transparent">Something Great</span>
           </h2>
-          <p className="text-gray-400 text-lg max-w-2xl mx-auto">
+          <p className="text-gray-600 text-lg max-w-2xl mx-auto">
             Ready to transform your brand? Get in touch and let's discuss your project
           </p>
         </div>
@@ -85,8 +85,8 @@ export const Contact = () => {
                     <Mail className="w-6 h-6 text-cyan-400" />
                   </div>
                   <div>
-                    <h3 className="text-white font-semibold mb-2">Email Us</h3>
-                    <a href={`mailto:${contactData.email}`} className="text-gray-400 hover:text-cyan-400 transition-colors text-sm">
+                    <h3 className="text-gray-900 font-semibold mb-2">Email Us</h3>
+                    <a href={`mailto:${contactData.email}`} className="text-gray-600 hover:text-cyan-400 transition-colors text-sm">
                       {contactData.email}
                     </a>
                   </div>
@@ -102,8 +102,8 @@ export const Contact = () => {
                     <Phone className="w-6 h-6 text-lime-400" />
                   </div>
                   <div>
-                    <h3 className="text-white font-semibold mb-2">Call Us</h3>
-                    <a href={`tel:${contactData.phone}`} className="text-gray-400 hover:text-lime-400 transition-colors text-sm">
+                    <h3 className="text-gray-900 font-semibold mb-2">Call Us</h3>
+                    <a href={`tel:${contactData.phone}`} className="text-gray-600 hover:text-lime-400 transition-colors text-sm">
                       {contactData.phone}
                     </a>
                   </div>
@@ -119,8 +119,8 @@ export const Contact = () => {
                     <MapPin className="w-6 h-6 text-cyan-400" />
                   </div>
                   <div>
-                    <h3 className="text-white font-semibold mb-2">Visit Us</h3>
-                    <p className="text-gray-400 text-sm">
+                    <h3 className="text-gray-900 font-semibold mb-2">Visit Us</h3>
+                    <p className="text-gray-600 text-sm">
                       {contactData.address}
                     </p>
                   </div>
@@ -150,7 +150,7 @@ export const Contact = () => {
           {/* Contact Form */}
           <Card className="lg:col-span-2 bg-gray-900/50 border-gray-800 backdrop-blur-sm">
             <CardHeader>
-              <CardTitle className="text-2xl text-white">Send Us a Message</CardTitle>
+              <CardTitle className="text-2xl text-gray-900">Send Us a Message</CardTitle>
             </CardHeader>
             <CardContent>
               <form onSubmit={handleSubmit} className="space-y-6">
@@ -164,7 +164,7 @@ export const Contact = () => {
                       value={formData.name}
                       onChange={handleChange}
                       required
-                      className="bg-gray-950/50 border-gray-800 focus:border-cyan-500 text-white placeholder:text-gray-600"
+                      className="bg-gray-950/50 border-gray-800 focus:border-cyan-500 text-gray-900 placeholder:text-gray-600"
                     />
                   </div>
 
@@ -178,7 +178,7 @@ export const Contact = () => {
                       value={formData.email}
                       onChange={handleChange}
                       required
-                      className="bg-gray-950/50 border-gray-800 focus:border-cyan-500 text-white placeholder:text-gray-600"
+                      className="bg-gray-950/50 border-gray-800 focus:border-cyan-500 text-gray-900 placeholder:text-gray-600"
                     />
                   </div>
                 </div>
@@ -191,7 +191,7 @@ export const Contact = () => {
                     placeholder="Your Company"
                     value={formData.company}
                     onChange={handleChange}
-                    className="bg-gray-950/50 border-gray-800 focus:border-cyan-500 text-white placeholder:text-gray-600"
+                    className="bg-gray-950/50 border-gray-800 focus:border-cyan-500 text-gray-900 placeholder:text-gray-600"
                   />
                 </div>
 
@@ -205,14 +205,14 @@ export const Contact = () => {
                     value={formData.message}
                     onChange={handleChange}
                     required
-                    className="bg-gray-950/50 border-gray-800 focus:border-cyan-500 text-white placeholder:text-gray-600 resize-none"
+                    className="bg-gray-950/50 border-gray-800 focus:border-cyan-500 text-gray-900 placeholder:text-gray-600 resize-none"
                   />
                 </div>
 
                 <Button
                   type="submit"
                   disabled={isSubmitting}
-                  className="w-full bg-gradient-to-r from-cyan-500 to-cyan-600 hover:from-cyan-600 hover:to-cyan-700 text-white border-0 shadow-xl shadow-cyan-500/30 hover:shadow-cyan-500/50 transition-all duration-300 py-6 text-lg group"
+                  className="w-full bg-gradient-to-r from-cyan-500 to-cyan-600 hover:from-cyan-600 hover:to-cyan-700 text-gray-900 border-0 shadow-xl shadow-cyan-500/30 hover:shadow-cyan-500/50 transition-all duration-300 py-6 text-lg group"
                 >
                   {isSubmitting ? (
                     <span>Sending...</span>

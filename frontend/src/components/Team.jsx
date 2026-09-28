@@ -5,7 +5,7 @@ import { teamData } from '../data/mock';
 
 export const Team = () => {
   return (
-    <section id="team" className="relative py-32 bg-black overflow-hidden">
+    <section id="team" className="relative py-32 overflow-hidden" style={{backgroundColor: '#FFFFFF'}}>
       {/* Background Elements */}
       <div className="absolute inset-0 opacity-10">
         <div className="absolute inset-0" style={{
@@ -24,10 +24,10 @@ export const Team = () => {
             <span className="text-lime-400 text-sm font-medium">Our Team</span>
           </div>
           <h2 className="text-4xl md:text-6xl font-bold">
-            <span className="text-white">Meet The </span>
+            <span className="text-gray-900">Meet The </span>
             <span className="bg-gradient-to-r from-lime-400 to-cyan-400 bg-clip-text text-transparent">Experts</span>
           </h2>
-          <p className="text-gray-400 text-lg max-w-2xl mx-auto">
+          <p className="text-gray-600 text-lg max-w-2xl mx-auto">
             Talented professionals dedicated to bringing your vision to life
           </p>
         </div>
@@ -70,13 +70,13 @@ export const Team = () => {
 
               {/* Content */}
               <CardContent className="p-6 space-y-2">
-                <h3 className="text-xl font-bold text-white group-hover:text-lime-400 transition-colors duration-300">
+                <h3 className="text-xl font-bold text-gray-900 group-hover:text-lime-400 transition-colors duration-300">
                   {member.name}
                 </h3>
                 <p className="text-cyan-400 text-sm font-medium">
                   {member.role}
                 </p>
-                <p className="text-gray-400 text-sm leading-relaxed">
+                <p className="text-gray-600 text-sm leading-relaxed">
                   {member.bio}
                 </p>
 
@@ -92,10 +92,10 @@ export const Team = () => {
         {/* Call to Action */}
         <div className="mt-20 text-center">
           <div className="inline-block p-8 bg-gradient-to-br from-gray-900/80 to-gray-950/80 border border-gray-800 rounded-2xl backdrop-blur-sm hover:border-lime-500/30 transition-all duration-300">
-            <h3 className="text-2xl font-bold text-white mb-3">
+            <h3 className="text-2xl font-bold text-gray-900 mb-3">
               Want to Join Our Team?
             </h3>
-            <p className="text-gray-400 mb-6">
+            <p className="text-gray-600 mb-6">
               We're always looking for talented individuals
             </p>
             <button className="px-8 py-3 bg-gradient-to-r from-lime-500 to-lime-600 hover:from-lime-600 hover:to-lime-700 text-black font-semibold rounded-lg transition-all duration-300 hover:scale-105 shadow-lg shadow-lime-500/30">

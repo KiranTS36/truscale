@@ -7,14 +7,14 @@ export const LogoMarquee = () => {
   const logos = [...clientLogos, ...clientLogos];
 
   return (
-    <section className="py-20 overflow-hidden" style={{backgroundColor: '#0F0F0F'}}>
+    <section className="py-20 overflow-hidden" style={{backgroundColor: '#FFFFFF', borderTop: '1px solid #E5E5E5', borderBottom: '1px solid #E5E5E5'}}>
       <div className="mb-12 text-center">
         <motion.p 
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           className="text-sm font-semibold tracking-wider uppercase"
-          style={{color: '#6B6B6B'}}
+          style={{color: '#999999'}}
         >
           Trusted by ambitious brands
         </motion.p>
@@ -52,8 +52,8 @@ export const LogoMarquee = () => {
         </div>
 
         {/* Gradient overlays */}
-        <div className="absolute left-0 top-0 bottom-0 w-32 bg-gradient-to-r from-[#0F0F0F] to-transparent pointer-events-none" />
-        <div className="absolute right-0 top-0 bottom-0 w-32 bg-gradient-to-l from-[#0F0F0F] to-transparent pointer-events-none" />
+        <div className="absolute left-0 top-0 bottom-0 w-32 bg-gradient-to-r from-white to-transparent pointer-events-none" />
+        <div className="absolute right-0 top-0 bottom-0 w-32 bg-gradient-to-l from-white to-transparent pointer-events-none" />
       </div>
     </section>
   );

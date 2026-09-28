@@ -6,7 +6,7 @@ import { useState } from 'react';
 
 export const ProblemSection = () => {
   return (
-    <section className="py-32 relative overflow-hidden" style={{backgroundColor: '#000000'}}>
+    <section className="py-32 relative overflow-hidden" style={{backgroundColor: '#FFFFFF'}}>
       <div className="max-w-7xl mx-auto px-6 lg:px-12">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -16,13 +16,13 @@ export const ProblemSection = () => {
           className="text-center mb-16"
         >
           <div className="inline-block px-4 py-2 rounded-full mb-6" style={{
-            background: 'rgba(255, 255, 255, 0.05)',
-            border: '1px solid rgba(255, 255, 255, 0.1)'
+            background: 'rgba(0, 0, 0, 0.02)',
+            border: '1px solid #E5E5E5'
           }}>
             <span className="text-sm font-semibold" style={{color: '#AAFF00'}}>The Problem</span>
           </div>
           
-          <h2 className="text-4xl md:text-6xl font-black mb-6" style={{color: '#FFFFFF', fontFamily: 'Poppins, sans-serif'}}>
+          <h2 className="text-4xl md:text-6xl font-black mb-6" style={{color: '#1A1A1A', fontFamily: 'Poppins, sans-serif'}}>
             You're stuck in growth
             <span className="gradient-text-lime"> limbo</span>
           </h2>
@@ -39,13 +39,13 @@ export const ProblemSection = () => {
               className="p-8 rounded-2xl group hover:scale-105 transition-all duration-300 cursor-pointer"
               style={{
                 background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.03) 0%, rgba(255, 255, 255, 0.01) 100%)',
-                border: '1px solid rgba(255, 255, 255, 0.1)'
+                border: '1px solid #E5E5E5'
               }}
             >
-              <h3 className="text-2xl font-bold mb-4 group-hover:text-[#AAFF00] transition-colors" style={{color: '#FFFFFF'}}>
+              <h3 className="text-2xl font-bold mb-4 group-hover:text-[#AAFF00] transition-colors" style={{color: '#1A1A1A'}}>
                 {problem.title}
               </h3>
-              <p style={{color: '#A8A8A8', lineHeight: '1.7'}}>
+              <p style={{color: '#666666', lineHeight: '1.7'}}>
                 {problem.description}
               </p>
             </motion.div>

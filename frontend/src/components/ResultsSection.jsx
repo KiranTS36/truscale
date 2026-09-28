@@ -5,7 +5,7 @@ import { TrendingUp, ArrowUpRight } from 'lucide-react';
 
 export const ResultsSection = () => {
   return (
-    <section className="py-32 relative overflow-hidden" style={{backgroundColor: '#000000'}}>
+    <section className="py-32 relative overflow-hidden" style={{backgroundColor: '#FFFFFF'}}>
       <div className="max-w-7xl mx-auto px-6 lg:px-12">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -21,12 +21,12 @@ export const ResultsSection = () => {
             <span className="text-sm font-semibold" style={{color: '#AAFF00'}}>Our Work</span>
           </div>
           
-          <h2 className="text-4xl md:text-6xl font-black mb-6" style={{color: '#FFFFFF', fontFamily: 'Poppins, sans-serif'}}>
+          <h2 className="text-4xl md:text-6xl font-black mb-6" style={{color: '#1A1A1A', fontFamily: 'Poppins, sans-serif'}}>
             Real brands.
             <span className="gradient-text-lime"> Real results.</span>
           </h2>
           
-          <p className="text-xl max-w-3xl mx-auto" style={{color: '#A8A8A8'}}>
+          <p className="text-xl max-w-3xl mx-auto" style={{color: '#666666'}}>
             We don't do case studies. We create success stories.
           </p>
         </motion.div>
@@ -69,23 +69,23 @@ export const ResultsSection = () => {
                     background: 'rgba(43, 78, 255, 0.9)',
                   }}>
                     <TrendingUp className="w-4 h-4" style={{color: '#AAFF00'}} />
-                    <span className="text-sm font-bold" style={{color: '#FFFFFF'}}>
+                    <span className="text-sm font-bold" style={{color: '#1A1A1A'}}>
                       {result.metric}
                     </span>
                   </div>
-                  <span className="text-xs mt-1 inline-block" style={{color: '#A8A8A8'}}>
+                  <span className="text-xs mt-1 inline-block" style={{color: '#666666'}}>
                     {result.metricLabel}
                   </span>
                 </div>
               </div>
 
               {/* Content */}
-              <div className="p-6" style={{backgroundColor: '#0F0F0F'}}>
-                <h3 className="text-2xl font-bold mb-2 group-hover:text-[#AAFF00] transition-colors" style={{color: '#FFFFFF'}}>
+              <div className="p-6" style={{backgroundColor: '#FFFFFF'}}>
+                <h3 className="text-2xl font-bold mb-2 group-hover:text-[#AAFF00] transition-colors" style={{color: '#1A1A1A'}}>
                   {result.brand}
                 </h3>
                 
-                <p className="mb-4" style={{color: '#A8A8A8', lineHeight: '1.6'}}>
+                <p className="mb-4" style={{color: '#666666', lineHeight: '1.6'}}>
                   {result.description}
                 </p>
 
