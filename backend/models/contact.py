@@ -1,17 +1,11 @@
-from pydantic import BaseModel, EmailStr
-from datetime import datetime
+from pydantic import BaseModel, ConfigDict, EmailStr, Field
+from datetime import datetime, timezone
 from typing import Optional
 
+
 class ContactLead(BaseModel):
-    name: str
-    email: EmailStr
-    company: Optional[str] = None
-    message: str
-    created_at: datetime = None
-    source: str = "website"
-    
-    class Config:
-        json_schema_extra = {
+    model_config = ConfigDict(
+        json_schema_extra={
             "example": {
                 "name": "John Doe",
                 "email": "john@company.com",
@@ -19,10 +13,19 @@ class ContactLead(BaseModel):
                 "message": "Looking to scale our growth"
             }
         }
+    )
+
+    name: str
+    email: EmailStr
+    company: Optional[str] = None
+    message: str
+    created_at: datetime = Field(default_factory=lambda: datetime.now(timezone.utc))
+    source: str = "website"
+
 
 class AnalyticsEvent(BaseModel):
-    event_type: str  # page_view, form_submit, scroll_depth, etc.
+    event_type: str
     page: str
-    data: dict = {}
-    timestamp: datetime = None
+    data: dict = Field(default_factory=dict)
+    timestamp: datetime = Field(default_factory=lambda: datetime.now(timezone.utc))
     session_id: Optional[str] = None

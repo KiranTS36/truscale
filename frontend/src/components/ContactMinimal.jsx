@@ -1,46 +1,44 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Button } from './ui/button';
-import { Input } from './ui/input';
-import { Textarea } from './ui/textarea';
-import { ArrowRight, Mail, Phone, MapPin } from 'lucide-react';
+import { ArrowRight, Mail, MapPin, Phone } from 'lucide-react';
 import { toast } from 'sonner';
 import axios from 'axios';
+import { trackEvent } from '../lib/analytics';
 
 const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
 
+const initialFormState = {
+  name: '',
+  email: '',
+  company: '',
+  message: ''
+};
+
 export const ContactMinimal = () => {
-  const [formData, setFormData] = useState({
-    name: '',
-    email: '',
-    company: '',
-    message: ''
-  });
+  const [formData, setFormData] = useState(initialFormState);
   const [isSubmitting, setIsSubmitting] = useState(false);
 
-  const handleSubmit = async (e) => {
-    e.preventDefault();
-    setIsSubmitting(true);
-    
-    try {
-      // Track form submission event
-      await axios.post(`${BACKEND_URL}/api/contact/analytics`, {
-        event_type: 'form_submit',
-        page: window.location.pathname,
-        data: { form: 'contact', company: formData.company }
-      });
+  const updateField = (field, value) => {
+    setFormData((current) => ({ ...current, [field]: value }));
+  };
 
-      // Submit contact form
+  const handleSubmit = async (event) => {
+    event.preventDefault();
+    setIsSubmitting(true);
+
+    try {
       const response = await axios.post(`${BACKEND_URL}/api/contact/submit`, formData);
-      
+
       if (response.data.success) {
         toast.success('Message sent!', {
           description: response.data.message
         });
-        setFormData({ name: '', email: '', company: '', message: '' });
+        trackEvent('form_submit_success', { form: 'contact', company: formData.company || 'unknown' });
+        setFormData(initialFormState);
       }
     } catch (error) {
       console.error('Form submission error:', error);
+      trackEvent('form_submit_error', { form: 'contact' });
       toast.error('Failed to send message', {
         description: 'Please try again or email us directly.'
       });
@@ -50,127 +48,127 @@ export const ContactMinimal = () => {
   };
 
   return (
-    <section id="contact" className="py-32" style={{backgroundColor: '#FFFFFF'}}>
-      <div className="max-w-4xl mx-auto px-6 lg:px-12">
+    <section id="contact" className="bg-white py-24 sm:py-32 lg:py-40" data-testid="contact-section">
+      <div className="mx-auto grid max-w-7xl gap-12 px-6 sm:px-10 lg:grid-cols-[0.9fr_1.1fr] lg:gap-20 lg:px-16 xl:px-24">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
-          className="text-center mb-16"
+          viewport={{ once: true, margin: '-80px' }}
+          transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1] }}
+          className="lg:sticky lg:top-32 lg:self-start"
         >
-          <h2 className="text-5xl md:text-7xl font-bold mb-6" style={{
-            color: '#1A1A1A',
-            fontFamily: 'Poppins, sans-serif',
-            lineHeight: '1.1'
-          }}>
+          <div className="section-label mb-6">Contact</div>
+          <h2 className="text-4xl font-extrabold leading-[1.02] tracking-tight text-[#0A0A0A] sm:text-5xl lg:text-6xl">
             Let's talk growth.
           </h2>
-          <p className="text-xl" style={{color: '#666666'}}>
-            Book a 30-minute call. No pitch. Just honest conversation.
+          <p className="mt-6 max-w-xl text-lg leading-relaxed text-[#667085]">
+            Book a 30-minute call. No pitch. Just an honest conversation about where growth is leaking.
           </p>
+
+          <div className="mt-12 space-y-6">
+            <a href="mailto:kiran@adrecipes.com" data-testid="contact-email-link" className="group flex items-center gap-4 text-[#0A0A0A]">
+              <span className="flex h-12 w-12 items-center justify-center rounded-full bg-[#ECEFFE] text-[#3D5AFE] transition-colors group-hover:bg-[#AAFF00] group-hover:text-[#0A0A0A]">
+                <Mail className="h-5 w-5" />
+              </span>
+              <span>
+                <span className="block text-xs font-bold uppercase tracking-[0.18em] text-[#98A2B3]">Email</span>
+                <span className="mt-1 block font-semibold">kiran@adrecipes.com</span>
+              </span>
+            </a>
+
+            <a href="tel:+919811456892" data-testid="contact-phone-link" className="group flex items-center gap-4 text-[#0A0A0A]">
+              <span className="flex h-12 w-12 items-center justify-center rounded-full bg-[#ECEFFE] text-[#3D5AFE] transition-colors group-hover:bg-[#AAFF00] group-hover:text-[#0A0A0A]">
+                <Phone className="h-5 w-5" />
+              </span>
+              <span>
+                <span className="block text-xs font-bold uppercase tracking-[0.18em] text-[#98A2B3]">Phone</span>
+                <span className="mt-1 block font-semibold">+91 98114 56892</span>
+              </span>
+            </a>
+
+            <div className="flex items-center gap-4 text-[#0A0A0A]">
+              <span className="flex h-12 w-12 items-center justify-center rounded-full bg-[#ECEFFE] text-[#3D5AFE]">
+                <MapPin className="h-5 w-5" />
+              </span>
+              <span>
+                <span className="block text-xs font-bold uppercase tracking-[0.18em] text-[#98A2B3]">Location</span>
+                <span className="mt-1 block font-semibold">Gurugram, Haryana</span>
+              </span>
+            </div>
+          </div>
         </motion.div>
 
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.8, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
+          viewport={{ once: true, margin: '-80px' }}
+          transition={{ duration: 0.75, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
+          className="premium-card p-6 sm:p-10"
         >
-          <form onSubmit={handleSubmit} className="space-y-6 mb-16">
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              <Input
-                placeholder="Your name"
-                value={formData.name}
-                onChange={(e) => setFormData({...formData, name: e.target.value})}
-                required
-                className="h-14 text-base rounded-xl"
-                style={{
-                  backgroundColor: '#FAFAFA',
-                  borderColor: '#E5E5E5',
-                  color: '#1A1A1A'
-                }}
-              />
-              <Input
-                type="email"
-                placeholder="Your email"
-                value={formData.email}
-                onChange={(e) => setFormData({...formData, email: e.target.value})}
-                required
-                className="h-14 text-base rounded-xl"
-                style={{
-                  backgroundColor: '#FAFAFA',
-                  borderColor: '#E5E5E5',
-                  color: '#1A1A1A'
-                }}
-              />
+          <form onSubmit={handleSubmit} className="space-y-5" data-testid="contact-form">
+            <div className="grid gap-5 md:grid-cols-2">
+              <label className="block">
+                <span className="mb-2 block text-sm font-semibold text-[#0A0A0A]">Name</span>
+                <input
+                  type="text"
+                  value={formData.name}
+                  onChange={(event) => updateField('name', event.target.value)}
+                  required
+                  placeholder="Your name"
+                  data-testid="contact-name-input"
+                  className="h-14 w-full rounded-2xl border border-[#D0D5DD] bg-[#F8F9FA] px-5 text-base text-[#0A0A0A] outline-none transition-colors placeholder:text-[#98A2B3] focus:border-[#3D5AFE] focus:bg-white"
+                />
+              </label>
+
+              <label className="block">
+                <span className="mb-2 block text-sm font-semibold text-[#0A0A0A]">Email</span>
+                <input
+                  type="email"
+                  value={formData.email}
+                  onChange={(event) => updateField('email', event.target.value)}
+                  required
+                  placeholder="you@company.com"
+                  data-testid="contact-email-input"
+                  className="h-14 w-full rounded-2xl border border-[#D0D5DD] bg-[#F8F9FA] px-5 text-base text-[#0A0A0A] outline-none transition-colors placeholder:text-[#98A2B3] focus:border-[#3D5AFE] focus:bg-white"
+                />
+              </label>
             </div>
 
-            <Input
-              placeholder="Company name"
-              value={formData.company}
-              onChange={(e) => setFormData({...formData, company: e.target.value})}
-              className="h-14 text-base rounded-xl"
-              style={{
-                backgroundColor: '#FAFAFA',
-                borderColor: '#E5E5E5',
-                color: '#1A1A1A'
-              }}
-            />
+            <label className="block">
+              <span className="mb-2 block text-sm font-semibold text-[#0A0A0A]">Company</span>
+              <input
+                type="text"
+                value={formData.company}
+                onChange={(event) => updateField('company', event.target.value)}
+                placeholder="Company name"
+                data-testid="contact-company-input"
+                className="h-14 w-full rounded-2xl border border-[#D0D5DD] bg-[#F8F9FA] px-5 text-base text-[#0A0A0A] outline-none transition-colors placeholder:text-[#98A2B3] focus:border-[#3D5AFE] focus:bg-white"
+              />
+            </label>
 
-            <Textarea
-              placeholder="Tell us about your growth challenges..."
-              value={formData.message}
-              onChange={(e) => setFormData({...formData, message: e.target.value})}
-              required
-              rows={6}
-              className="text-base rounded-xl resize-none"
-              style={{
-                backgroundColor: '#FAFAFA',
-                borderColor: '#E5E5E5',
-                color: '#1A1A1A'
-              }}
-            />
+            <label className="block">
+              <span className="mb-2 block text-sm font-semibold text-[#0A0A0A]">Growth challenge</span>
+              <textarea
+                value={formData.message}
+                onChange={(event) => updateField('message', event.target.value)}
+                required
+                rows={7}
+                placeholder="Tell us what's blocking your next stage of growth..."
+                data-testid="contact-message-input"
+                className="w-full resize-none rounded-2xl border border-[#D0D5DD] bg-[#F8F9FA] px-5 py-4 text-base text-[#0A0A0A] outline-none transition-colors placeholder:text-[#98A2B3] focus:border-[#3D5AFE] focus:bg-white"
+              />
+            </label>
 
-            <Button
+            <button
               type="submit"
-              size="lg"
               disabled={isSubmitting}
-              className="w-full md:w-auto text-white border-0 text-base px-8 py-6 rounded-full font-medium transition-all duration-300 hover:scale-105 group"
-              style={{
-                background: '#3D5AFE',
-                boxShadow: '0 4px 20px rgba(61, 90, 254, 0.2)'
-              }}
+              data-testid="contact-form-submit-button"
+              className="group inline-flex w-full items-center justify-center rounded-full bg-[#3D5AFE] px-8 py-4 text-base font-bold text-white shadow-[0_18px_45px_rgba(61,90,254,0.22)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#2A46E2] disabled:cursor-not-allowed disabled:opacity-60 md:w-auto"
             >
               {isSubmitting ? 'Sending...' : 'Send message'}
-              <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
-            </Button>
+              <ArrowRight className="ml-2 h-5 w-5 transition-transform duration-300 group-hover:translate-x-1" />
+            </button>
           </form>
-
-          {/* Contact Info */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 pt-16" style={{borderTop: '1px solid #E5E5E5'}}>
-            <div>
-              <Mail className="w-6 h-6 mb-3" style={{color: '#3D5AFE'}} />
-              <div className="text-sm" style={{color: '#999999'}}>Email</div>
-              <a href="mailto:kiran@adrecipes.com" className="text-base font-medium" style={{color: '#1A1A1A'}}>
-                kiran@adrecipes.com
-              </a>
-            </div>
-            <div>
-              <Phone className="w-6 h-6 mb-3" style={{color: '#3D5AFE'}} />
-              <div className="text-sm" style={{color: '#999999'}}>Phone</div>
-              <a href="tel:+919811456892" className="text-base font-medium" style={{color: '#1A1A1A'}}>
-                +91 98114 56892
-              </a>
-            </div>
-            <div>
-              <MapPin className="w-6 h-6 mb-3" style={{color: '#3D5AFE'}} />
-              <div className="text-sm" style={{color: '#999999'}}>Location</div>
-              <div className="text-base font-medium" style={{color: '#1A1A1A'}}>
-                Gurugram, Haryana
-              </div>
-            </div>
-          </div>
         </motion.div>
       </div>
     </section>
@@ -179,43 +177,31 @@ export const ContactMinimal = () => {
 
 export const FooterMinimal = () => {
   return (
-    <footer className="py-16" style={{backgroundColor: '#FAFAFA', borderTop: '1px solid #E5E5E5'}}>
-      <div className="max-w-6xl mx-auto px-6 lg:px-12">
-        <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
-          {/* Logo */}
+    <footer className="border-t border-[#E4E7EC] bg-[#F8F9FA] py-14" data-testid="footer">
+      <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16 xl:px-24">
+        <div className="flex flex-col gap-10 md:flex-row md:items-start md:justify-between">
           <div>
-            <div className="text-2xl font-bold mb-2" style={{
-              color: '#1A1A1A',
-              fontFamily: 'Poppins, sans-serif'
-            }}>
-              TruScale
-            </div>
-            <div className="text-sm" style={{color: '#999999'}}>
-              Growth that compounds.
-            </div>
+            <div className="text-3xl font-extrabold tracking-tight text-[#0A0A0A]">TruScale</div>
+            <div className="mt-2 text-sm text-[#667085]">Growth that compounds.</div>
           </div>
 
-          {/* Links */}
-          <div className="flex gap-8">
-            <a href="#services" className="text-sm transition-colors" style={{color: '#666666'}}>
+          <nav className="flex flex-wrap gap-6" aria-label="Footer navigation">
+            <a href="#services" data-testid="footer-link-services" className="text-sm font-semibold text-[#667085] transition-colors hover:text-[#3D5AFE]">
               Services
             </a>
-            <a href="#team" className="text-sm transition-colors" style={{color: '#666666'}}>
+            <a href="#team" data-testid="footer-link-team" className="text-sm font-semibold text-[#667085] transition-colors hover:text-[#3D5AFE]">
               Team
             </a>
-            <a href="#results" className="text-sm transition-colors" style={{color: '#666666'}}>
+            <a href="#results" data-testid="footer-link-results" className="text-sm font-semibold text-[#667085] transition-colors hover:text-[#3D5AFE]">
               Results
             </a>
-            <a href="#contact" className="text-sm transition-colors" style={{color: '#666666'}}>
+            <a href="#contact" data-testid="footer-link-contact" className="text-sm font-semibold text-[#667085] transition-colors hover:text-[#3D5AFE]">
               Contact
             </a>
-          </div>
+          </nav>
         </div>
 
-        <div className="mt-12 pt-8 text-center text-sm" style={{
-          borderTop: '1px solid #E5E5E5',
-          color: '#999999'
-        }}>
+        <div className="mt-12 border-t border-[#E4E7EC] pt-8 text-sm text-[#98A2B3]">
           © {new Date().getFullYear()} TruScale. All rights reserved.
         </div>
       </div>

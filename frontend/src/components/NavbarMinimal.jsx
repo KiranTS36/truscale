@@ -1,5 +1,4 @@
 import React, { useState, useEffect } from 'react';
-import { Button } from './ui/button';
 import { Menu, X } from 'lucide-react';
 import { motion } from 'framer-motion';
 
@@ -11,7 +10,9 @@ export const NavbarMinimal = () => {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 50);
     };
-    window.addEventListener('scroll', handleScroll);
+
+    handleScroll();
+    window.addEventListener('scroll', handleScroll, { passive: true });
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
@@ -35,104 +36,91 @@ export const NavbarMinimal = () => {
       initial={{ y: -100 }}
       animate={{ y: 0 }}
       transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300`}
+      className="fixed left-0 right-0 top-0 z-50 transition-all duration-300"
       style={{
-        backgroundColor: isScrolled ? 'rgba(255, 255, 255, 0.9)' : 'transparent',
-        backdropFilter: isScrolled ? 'blur(10px)' : 'none',
-        borderBottom: isScrolled ? '1px solid #E5E5E5' : 'none'
+        backgroundColor: isScrolled ? 'rgba(255, 255, 255, 0.9)' : 'rgba(255, 255, 255, 0.72)',
+        backdropFilter: 'blur(14px)',
+        borderBottom: isScrolled ? '1px solid #E4E7EC' : '1px solid transparent'
       }}
+      data-testid="main-navbar"
     >
-      <div className="max-w-7xl mx-auto px-6 lg:px-12">
-        <div className="flex items-center justify-between h-20">
-          {/* Logo */}
-          <motion.button
+      <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16 xl:px-24">
+        <div className="flex h-20 items-center justify-between">
+          <button
+            type="button"
             onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-            className="text-2xl font-bold"
-            style={{
-              color: '#1A1A1A',
-              fontFamily: 'Poppins, sans-serif'
-            }}
-            whileHover={{ scale: 1.05 }}
-            transition={{ duration: 0.2 }}
+            className="text-2xl font-extrabold tracking-tight text-[#0A0A0A] transition-colors hover:text-[#3D5AFE]"
+            data-testid="nav-logo-button"
           >
             TruScale
-          </motion.button>
+          </button>
 
-          {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center space-x-8">
+          <div className="hidden items-center gap-8 md:flex">
             {navLinks.map((link) => (
               <button
                 key={link.id}
+                type="button"
                 onClick={() => scrollToSection(link.id)}
-                className="text-sm font-medium relative group transition-colors duration-300"
-                style={{color: '#666666'}}
+                className="group relative text-sm font-semibold text-[#667085] transition-colors duration-300 hover:text-[#0A0A0A]"
+                data-testid={`nav-link-${link.id}`}
               >
-                <span className="group-hover:text-[#1A1A1A] transition-colors">{link.label}</span>
+                {link.label}
+                <span className="absolute -bottom-2 left-0 h-0.5 w-0 rounded-full bg-[#AAFF00] transition-all duration-300 group-hover:w-full" />
               </button>
             ))}
           </div>
 
-          {/* CTA Button */}
           <div className="hidden md:block">
-            <Button
+            <button
+              type="button"
               onClick={() => scrollToSection('contact')}
-              className="rounded-full font-medium transition-all duration-300 hover:scale-105"
-              style={{
-                background: '#3D5AFE',
-                color: '#FFFFFF',
-                border: 'none'
-              }}
+              className="rounded-full bg-[#3D5AFE] px-5 py-3 text-sm font-bold text-white shadow-[0_12px_30px_rgba(61,90,254,0.2)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#2A46E2]"
+              data-testid="nav-cta-button"
             >
               Book a call
-            </Button>
+            </button>
           </div>
 
-          {/* Mobile Menu Button */}
           <button
-            className="md:hidden transition-colors"
+            type="button"
+            className="text-[#0A0A0A] transition-colors md:hidden"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-            style={{color: '#1A1A1A'}}
+            data-testid="mobile-menu-button"
+            aria-label="Toggle navigation menu"
           >
             {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
           </button>
         </div>
       </div>
 
-      {/* Mobile Menu */}
       {isMobileMenuOpen && (
         <motion.div
           initial={{ opacity: 0, y: -20 }}
           animate={{ opacity: 1, y: 0 }}
           exit={{ opacity: 0, y: -20 }}
-          className="md:hidden"
-          style={{
-            backgroundColor: 'rgba(255, 255, 255, 0.98)',
-            backdropFilter: 'blur(10px)',
-            borderTop: '1px solid #E5E5E5'
-          }}
+          className="border-t border-[#E4E7EC] bg-white/95 backdrop-blur-xl md:hidden"
+          data-testid="mobile-menu"
         >
-          <div className="px-6 py-6 space-y-4">
+          <div className="space-y-4 px-6 py-6">
             {navLinks.map((link) => (
               <button
                 key={link.id}
+                type="button"
                 onClick={() => scrollToSection(link.id)}
-                className="block w-full text-left py-2 text-base transition-colors"
-                style={{color: '#666666'}}
+                className="block w-full py-2 text-left text-base font-semibold text-[#667085] transition-colors hover:text-[#0A0A0A]"
+                data-testid={`mobile-nav-link-${link.id}`}
               >
                 {link.label}
               </button>
             ))}
-            <Button
+            <button
+              type="button"
               onClick={() => scrollToSection('contact')}
-              className="w-full rounded-full font-medium"
-              style={{
-                background: '#3D5AFE',
-                color: '#FFFFFF',
-                border: 'none'
-              }}
+              className="w-full rounded-full bg-[#3D5AFE] px-5 py-3 text-sm font-bold text-white"
+              data-testid="mobile-nav-cta-button"
             >
               Book a call
-            </Button>
+            </button>
           </div>
         </motion.div>
       )}

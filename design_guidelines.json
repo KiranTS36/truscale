@@ -1,0 +1,161 @@
+{
+  "project_name": "TruScale - Awwwards-Level Marketing Agency",
+  "archetype": "Swiss Minimalist Kinetic Motion",
+  "theme": "Light",
+  "design_principles": [
+    "Epicslope Visual Rhythm: Minimalist, generous white space, low word count, punchy kinetic motion, high contrast",
+    "Mavan Content Blueprint: Strict sequential narrative flow (Intro, Problem, Positioning, Who We Are, What We Do, How We Do, Services, Team, Clients, Results, Testimonials, Contact)",
+    "Color Intentionality: Pure White background (#FFFFFF) with Royal Blue (#3D5AFE) for core authority and Lime Green (#AAFF00) for kinetic energy & high-contrast focal points",
+    "Micro-Interactions Everywhere: Lenis smooth momentum scrolling, magnetic hover states, text clip animations, staggered card reveals, custom reactive cursor badges",
+    "Data-Driven Accessibility: High contrast ratio WCAG AA+, keyboard navigable, prefers-reduced-motion support, explicit test identifiers (data-testid) on all interactive elements"
+  ],
+  "colors": {
+    "background": {
+      "main": "#FFFFFF",
+      "surface_light": "#F8F9FA",
+      "surface_subtle": "#F1F3F9",
+      "dark_accent": "#0A0A0A",
+      "card_bg": "#FFFFFF"
+    },
+    "brand": {
+      "royal_blue": "#3D5AFE",
+      "royal_blue_hover": "#2A46E2",
+      "royal_blue_light": "#ECEFFE",
+      "lime_green": "#AAFF00",
+      "lime_green_hover": "#98E600",
+      "lime_green_dark": "#1C2E00"
+    },
+    "text": {
+      "primary": "#0A0A0A",
+      "secondary": "#4A5568",
+      "muted": "#8C98A4",
+      "inverse": "#FFFFFF",
+      "lime_text": "#0A0A0A"
+    },
+    "borders": {
+      "subtle": "#E2E8F0",
+      "strong": "#0A0A0A",
+      "blue_tint": "rgba(61, 90, 254, 0.2)",
+      "lime_tint": "rgba(170, 255, 0, 0.4)"
+    }
+  },
+  "typography": {
+    "heading_font": "Poppins, 'Cabinet Grotesk', sans-serif",
+    "body_font": "Inter, 'Plus Jakarta Sans', sans-serif",
+    "mono_font": "'JetBrains Mono', monospace",
+    "scale": {
+      "hero_h1": "text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-black tracking-tight leading-[0.95]",
+      "section_h2": "text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight leading-none",
+      "card_h3": "text-xl sm:text-2xl md:text-3xl font-bold tracking-tight",
+      "subtitle": "text-lg sm:text-xl font-medium leading-relaxed text-secondary",
+      "body": "text-base sm:text-lg font-normal leading-relaxed text-secondary",
+      "caption": "text-xs sm:text-sm font-semibold uppercase tracking-[0.2em] text-muted"
+    }
+  },
+  "spacing_and_layout": {
+    "container_padding": "px-6 sm:px-10 lg:px-16 xl:px-24",
+    "section_margin": "py-24 sm:py-32 lg:py-40",
+    "grid_gap": "gap-8 lg:gap-16",
+    "bento_grid": "grid grid-cols-1 md:grid-cols-12 gap-6 lg:gap-10",
+    "card_padding": "p-8 sm:p-10 lg:p-12"
+  },
+  "sections_breakdown": {
+    "1_hero": {
+      "name": "Intro Hero",
+      "style": "Epicslope-inspired stark typography, floating live status badge with pulsing Lime Green indicator, Royal Blue CTA pill with magnetic magnetic effect, kinetic number counter",
+      "headline": "WE SCALE TECH LEADERS TO 100M+ ARR",
+      "tagline": "The performance-focused growth and positioning agency built for venture-backed disruptors."
+    },
+    "2_client_logos": {
+      "name": "Clients & Partners Marquee",
+      "style": "Continuous Lenis-synchronized infinite marquee, monochrome client logos with hover color reveal, live counter of client capital raised ($2.4B+)"
+    },
+    "3_problem": {
+      "name": "The Problem",
+      "style": "Mavan 'Growth Paradox' framework. Split 2-column asymmetric layout, high-contrast black callout box with Royal Blue stroke, listing key scaling bottlenecks"
+    },
+    "4_positioning": {
+      "name": "Our Positioning",
+      "style": "Interactive comparison matrix contrasting 'Legacy Agencies' vs 'TruScale Model', featuring Lime Green active highlights and hover state tooltips"
+    },
+    "5_who_we_are": {
+      "name": "Who We Are",
+      "style": "Mavan heritage & culture section. Studio photography, core founding principles grid, embedded video modal trigger"
+    },
+    "6_what_we_do": {
+      "name": "What We Do",
+      "style": "Kinetic typography reveal, 3 core growth pillars (Precision Positioning, Kinetic Acquisition, Enterprise Scaling) with hover reveal details"
+    },
+    "7_how_we_do": {
+      "name": "How We Do It",
+      "style": "4-stage systematic growth pipeline (Audit -> Architecture -> Acceleration -> Domination) with animated step progress bar"
+    },
+    "8_services": {
+      "name": "Services",
+      "style": "Epicslope-inspired minimalist interactive expandable accordion list with custom Royal Blue preview tags and Lime Green indicator dots upon hover",
+      "items": [
+        "Brand Strategy & Positioning",
+        "Performance Media & Acquisition",
+        "Conversion Engineering & CRO",
+        "Growth Analytics & Attribution",
+        "Creative Production & Motion Graphics"
+      ]
+    },
+    "9_team": {
+      "name": "Our Team",
+      "style": "Mavan-inspired team section (/our-team/). Interactive category filters (All, Leadership, Growth, Creative, Data), high-end studio portraits, hover detail card overlay, and bio detail drawer",
+      "members": [
+        {"name": "Alexander Vance", "role": "Founder & Chief Growth Officer", "image": "https://images.unsplash.com/photo-1563279004-a1dfc38cba96?crop=entropy&cs=srgb&fm=jpg&q=85"},
+        {"name": "Elena Rostova", "role": "Head of Brand Strategy", "image": "https://images.unsplash.com/photo-1779398261543-f67049f90415?crop=entropy&cs=srgb&fm=jpg&q=85"},
+        {"name": "Marcus Chen", "role": "VP of Performance Engineering", "image": "https://images.unsplash.com/photo-1556761175-b413da4baf72?crop=entropy&cs=srgb&fm=jpg&q=85"},
+        {"name": "Sophia Wright", "role": "Director of Creative Direction", "image": "https://images.unsplash.com/photo-1541746972996-4e0b0f43e02a?crop=entropy&cs=srgb&fm=jpg&q=85"}
+      ]
+    },
+    "10_results": {
+      "name": "Proven Results",
+      "style": "Bold metric counters (+340% Average Pipeline Growth, 14.2x ROAS, $2.4B Client Valuation Added) in stark 3-column grid with live graph preview triggers"
+    },
+    "11_testimonials": {
+      "name": "Client Testimonials",
+      "style": "Minimalist slider featuring quotes from VC partners & Tech Founders, avatar photos, company badges, and outcome metrics"
+    },
+    "12_contact": {
+      "name": "Contact & Growth Audit",
+      "style": "Interactive multi-step consultation brief form with budget sliders, service checkboxes, analytics-ready custom event tracking, and Instant Calendar booking drawer"
+    }
+  },
+  "interactive_components": {
+    "lenis_smooth_scroll": "Active smooth scroll engine wrapper",
+    "magnetic_button": "Framer motion spring physics for CTA buttons with Lime Green glow on hover",
+    "services_accordion": "Epicslope minimalist list with interactive hover preview images",
+    "team_modal": "Mavan-inspired profile drawer with key achievements and LinkedIn links",
+    "contact_form": "Multi-step form with validation, toast notifications via Sonner, and analytics trigger mock"
+  },
+  "testing_guidelines": {
+    "required_attribute": "data-testid",
+    "convention": "kebab-case, role-based",
+    "examples": [
+      "data-testid=\"nav-link-services\"",
+      "data-testid=\"hero-cta-button\"",
+      "data-testid=\"team-filter-all\"",
+      "data-testid=\"service-item-brand-strategy\"",
+      "data-testid=\"contact-form-submit-button\"",
+      "data-testid=\"client-logo-marquee\""
+    ]
+  },
+  "image_assets": {
+    "team_portraits": [
+      "https://images.unsplash.com/photo-1563279004-a1dfc38cba96?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "https://images.unsplash.com/photo-1779398261543-f67049f90415?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "https://images.unsplash.com/photo-1556761175-b413da4baf72?crop=entropy&cs=srgb&fm=jpg&q=85"
+    ],
+    "office_architecture": [
+      "https://images.unsplash.com/photo-1771652827413-03405ab1b8fb?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "https://images.unsplash.com/photo-1785170392017-bf995656f67e?crop=entropy&cs=srgb&fm=jpg&q=85"
+    ],
+    "team_at_work": [
+      "https://images.unsplash.com/photo-1541746972996-4e0b0f43e02a?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "https://images.unsplash.com/photo-1522071820081-009f0129c71c?crop=entropy&cs=srgb&fm=jpg&q=85"
+    ]
+  }
+}
