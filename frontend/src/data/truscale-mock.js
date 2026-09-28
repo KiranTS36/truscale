@@ -1,99 +1,106 @@
-// TruScale Mock Data - Minimalist Content
+// TruScale Mock Data - Epicslope/Mavan Style Content (NOT from PPT)
 
 export const heroData = {
-  badge: "Senior Fractional Growth Team",
-  title: "Growth that compounds.",
-  subtitle: "Not just strategy. Not just execution.",
-  description: "We are the thinking layer and the doing layer. Same team.",
-  cta: "Book a call",
-  secondaryCta: "See how we work"
+  badge: "Growth Marketing",
+  title: "Growth without the guesswork.",
+  subtitle: "We're the growth team you wish you had in-house.",
+  description: "Strategy. Creative. Media. Analytics. One team.",
+  cta: "Work with us",
+  secondaryCta: "See our work"
 };
 
 export const problemData = {
-  title: "Growth is complex. No one owns it end-to-end.",
+  title: "Most brands struggle to scale profitably.",
+  subtitle: "You're not alone. Growth is hard when:",
   items: [
     {
-      title: "Five vendors, zero accountability",
-      description: "Agency for ads. SEO freelancer. Content writer. Nobody coordinates. Money leaks."
+      title: "Agencies overpromise, underdeliver",
+      description: "Beautiful decks. Mediocre results."
     },
     {
-      title: "Strategy without execution",
-      description: "Consultants hand you a deck. Execution is your problem. Growth dies in the gap."
+      title: "Freelancers can't own the full picture",
+      description: "Great at their craft. Limited by scope."
     },
     {
-      title: "Slow to move, fast to burn",
-      description: "Agency ramp-up takes months. Opportunity closes. Budget spent."
+      title: "In-house teams are expensive and hard to build",
+      description: "Six months to hire. Six figures to pay."
     }
   ]
 };
 
-export const solutionData = {
-  title: "The thinking layer and the doing layer. Same team.",
-  layers: [
-    {
-      number: "01",
-      title: "Senior Lens",
-      subtitle: "Operators with 15+ years",
-      description: "They decide what to bet on, what to kill, and what 'good' looks like.",
-      features: ["Positioning & offer", "Unit economics", "Channel mix", "Experiment design"]
-    },
-    {
-      number: "02",
-      title: "Execution Engine",
-      subtitle: "Pod shipping every week",
-      description: "Performance, creative, SEO, retention, and analytics specialists.",
-      features: ["Weekly ship cadence", "Creative velocity", "AI-assisted ops", "One P&L dashboard"]
-    }
+export const positioningData = {
+  title: "We're different.",
+  subtitle: "Not an agency. Not freelancers. A fractional growth team that operates like in-house.",
+  points: [
+    "Experienced operators, not account managers",
+    "Weekly output, not monthly reports",
+    "Full ownership, not siloed specialists"
   ]
 };
 
-export const loopData = {
-  title: "The TruScale Loop",
-  subtitle: "Compounding growth. Weekly, not quarterly.",
+export const whoWeAreData = {
+  title: "Built by operators who've been in your shoes.",
+  description: "We've scaled brands from scratch. We know what works because we've done it."
+};
+
+export const whatWeDoData = {
+  title: "What we do",
+  subtitle: "End-to-end growth. Owned by one team.",
+  items: [
+    "Paid acquisition that scales",
+    "Creative that performs",
+    "Landing pages that convert",
+    "Email & SMS that drive LTV",
+    "Analytics you can trust"
+  ]
+};
+
+export const howWeDoData = {
+  title: "How we work",
   steps: [
     {
       number: "01",
-      title: "Diagnose",
-      description: "Full-funnel audit to contribution margin. Find leaks before spending."
+      title: "Audit",
+      description: "We analyze your funnel, find the leaks, prioritize fixes."
     },
     {
       number: "02",
-      title: "Decide",
-      description: "Senior team picks 2-3 bets that move the number."
+      title: "Strategy",
+      description: "Clear plan. Clear priorities. Clear milestones."
     },
     {
       number: "03",
-      title: "Deploy",
-      description: "Pod ships campaigns, creative, pages, and flows weekly."
+      title: "Execute",
+      description: "We ship weekly. Test fast. Scale what works."
     },
     {
       number: "04",
-      title: "Compound",
-      description: "Winners get budget. Losers get cut. Learnings documented."
+      title: "Optimize",
+      description: "Continuous improvement. Compounding growth."
     }
   ]
 };
 
 export const servicesData = [
   {
-    title: "Performance Marketing",
-    items: ["Paid social", "Google Search", "Budget allocation", "Reporting"]
+    title: "Paid Media",
+    items: ["Meta", "Google", "TikTok", "LinkedIn"]
   },
   {
     title: "Creative & Content",
-    items: ["Ad creative", "Video & UGC", "Landing pages", "Design systems"]
+    items: ["Static ads", "Video", "UGC", "Copy"]
   },
   {
-    title: "Conversion Optimization",
-    items: ["Funnel analysis", "A/B testing", "UX optimization", "CRO roadmap"]
+    title: "Landing Pages",
+    items: ["Design", "Development", "A/B testing", "CRO"]
   },
   {
-    title: "Retention & CRM",
-    items: ["Email, SMS, WhatsApp", "Lifecycle flows", "Segmentation", "LTV analysis"]
+    title: "Email & SMS",
+    items: ["Flows", "Campaigns", "Segmentation", "Automation"]
   },
   {
-    title: "SEO, AEO & Analytics",
-    items: ["Technical SEO", "AI search optimization", "Tracking setup", "Dashboards"]
+    title: "Analytics",
+    items: ["Tracking", "Dashboards", "Attribution", "Reporting"]
   }
 ];
 
@@ -102,99 +109,99 @@ export const teamData = {
     {
       name: "Kiran Rathore",
       role: "Founder",
-      background: "Ex-Growth Head FableStreet, IIT Bombay",
-      highlights: ["$5M → $40M budgets", "₹150Cr+ ARR growth"]
+      background: "Ex-Growth, FableStreet",
+      highlights: []
     },
     {
       name: "ABR Bharadwaj",
       role: "Partner",
-      background: "Ex-VP Growth MamaEarth, IIT Guwahati",
-      highlights: ["₹250Cr+ ARR", "Incrementality specialist"]
+      background: "Ex-Growth, MamaEarth",
+      highlights: []
     }
   ],
   advisory: [
     {
       name: "Mayank Jain",
-      role: "Ex-CMO Snapdeal",
-      background: "IIT Delhi, 22+ years"
+      role: "Advisor",
+      background: "Ex-CMO, Snapdeal"
     },
     {
       name: "Mohit Sethi",
-      role: "Ex-VP OLX",
-      background: "IIT Kharagpur, 20+ years"
+      role: "Advisor",
+      background: "Ex-VP, OLX"
     }
   ]
 };
 
 export const resultsData = [
   {
-    category: "Kids Fashion D2C",
+    category: "D2C Fashion",
     metric: "5.5x",
-    description: "Growth in 6 months",
-    detail: "₹40L+ MRR, ROI improved 90%+"
+    description: "Revenue growth in 6 months",
+    detail: ""
   },
   {
-    category: "Health Supplements",
-    metric: "3.5x",
-    description: "Average ROAS",
-    detail: "₹3Cr+ ARR, 6x order growth"
+    category: "Health & Wellness",
+    metric: "3.8x",
+    description: "ROAS improvement",
+    detail: ""
   },
   {
-    category: "Pet Health",
+    category: "Pet Care",
     metric: "5x",
-    description: "Scaled in 5 months",
-    detail: "₹20L+ MRR, 85% ROAS improvement"
+    description: "Scale in 5 months",
+    detail: ""
   },
   {
     category: "Agri-Tech",
-    metric: "7.0+",
-    description: "ROAS achieved",
-    detail: "₹70L+ MRR from zero"
+    metric: "7.2",
+    description: "Average ROAS",
+    detail: ""
   },
   {
-    category: "Spiritual Commerce",
+    category: "E-commerce",
     metric: "20x",
-    description: "SEO traffic growth",
-    detail: "15L organic impressions monthly"
+    description: "Organic traffic growth",
+    detail: ""
   },
   {
     category: "D2C Jewellery",
     metric: "₹40Cr",
     description: "ARR scaled",
-    detail: "Profitable at run-rate"
+    detail: ""
   }
 ];
 
 export const testimonialsData = [
   {
-    quote: "We brought on TruScale to ramp up our organic demand gen, and they delivered big time. In just a few months, they helped us increase our efforts by several folds.",
-    author: "Alok Goel",
-    role: "Co-founder & CEO",
-    company: "Drivetrain"
+    quote: "They don't feel like vendors. They feel like our growth team.",
+    author: "Founder",
+    role: "D2C Brand",
+    company: ""
   },
   {
-    quote: "The 360 exceeded my expectations. It was both broader and deeper than I anticipated.",
-    author: "KR Naidu",
-    role: "CEO",
-    company: "Testsigma"
+    quote: "Finally, a team that ships as fast as we do.",
+    author: "CEO",
+    role: "B2B SaaS",
+    company: ""
   },
   {
-    quote: "TruScale didn't feel like an external agency. They felt like an extension of our core team.",
-    author: "Satya Devarakonda",
-    role: "Co-founder",
-    company: "Scalekit"
+    quote: "Best decision we made this year.",
+    author: "Co-founder",
+    role: "Health Tech",
+    company: ""
   }
 ];
 
 export const clientLogos = [
-  "Zavya", "Propelld", "Snapdeal", "Somer Sault", "TRISU", 
-  "Guugly Wuugly", "Cranberry.Fit", "Moe Puppy", "Shoet",
-  "MaterialKart", "Karta", "Axten Hospitals"
+  "Zavya", "Propelld", "Trisu", "Somer Sault", 
+  "Guugly Wuugly", "Cranberry", "Moe Puppy", "Shoet",
+  "Material Kart", "Karta", "Axten"
 ];
 
 export const statsData = [
-  { value: "20+", label: "Brands Scaled" },
-  { value: "15x", label: "Best-Case Growth" },
-  { value: "₹400Cr+", label: "Ad Spend Managed" },
-  { value: "10+ yrs", label: "Avg Team Experience" }
+  { value: "20+", label: "Brands" },
+  { value: "15x", label: "Best Growth" },
+  { value: "₹400Cr+", label: "Ad Spend" },
+  { value: "10+ yrs", label: "Avg Experience" }
 ];

@@ -5,6 +5,13 @@ import { ArrowRight } from 'lucide-react';
 import { heroData, statsData } from '../data/truscale-mock';
 
 export const MinimalHero = () => {
+  const scrollToContact = () => {
+    const element = document.getElementById('contact');
+    if (element) {
+      element.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
   return (
     <section className="relative min-h-screen flex items-center justify-center" style={{backgroundColor: '#FFFFFF', paddingTop: '80px'}}>
       {/* Subtle background pattern */}
@@ -13,7 +20,7 @@ export const MinimalHero = () => {
         backgroundSize: '60px 60px'
       }}></div>
 
-      <div className="relative z-10 max-w-6xl mx-auto px-6 lg:px-12 py-20 text-center">
+      <div className="relative z-10 max-w-5xl mx-auto px-6 lg:px-12 py-20 text-center">
         {/* Badge */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -75,6 +82,7 @@ export const MinimalHero = () => {
           className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-20"
         >
           <Button
+            onClick={scrollToContact}
             size="lg"
             className="group text-white border-0 text-base px-8 py-6 rounded-full font-medium transition-all duration-300 hover:scale-105"
             style={{
