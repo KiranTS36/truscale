@@ -72,7 +72,7 @@ export const SolutionSection = () => {
   const [openPillar, setOpenPillar] = useState(null);
 
   return (
-    <section className="py-32 relative overflow-hidden" style={{backgroundColor: '#FAFAF8'}}>
+    <section className="py-32 relative overflow-hidden" style={{backgroundColor: '#FFFFFF'}}>
       <div className="max-w-7xl mx-auto px-6 lg:px-12">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -82,8 +82,8 @@ export const SolutionSection = () => {
           className="text-center mb-16"
         >
           <div className="inline-block px-4 py-2 rounded-full mb-6" style={{
-            background: 'rgba(43, 78, 255, 0.1)',
-            border: '1px solid rgba(43, 78, 255, 0.2)'
+            background: 'rgba(43, 78, 255, 0.08)',
+            border: '1px solid rgba(43, 78, 255, 0.15)'
           }}>
             <span className="text-sm font-semibold" style={{color: '#2B4EFF'}}>The Solution</span>
           </div>
@@ -109,7 +109,8 @@ export const SolutionSection = () => {
               style={{
                 background: '#FFFFFF',
                 border: '2px solid',
-                borderColor: openPillar === pillar.id ? '#2B4EFF' : '#E2E0DB'
+                borderColor: openPillar === pillar.id ? '#2B4EFF' : '#E8E8E8',
+                boxShadow: openPillar === pillar.id ? '0 10px 40px rgba(43, 78, 255, 0.1)' : '0 4px 12px rgba(0, 0, 0, 0.03)'
               }}
             >
               <button
@@ -141,7 +142,7 @@ export const SolutionSection = () => {
                 transition={{ duration: 0.3 }}
                 className="overflow-hidden"
               >
-                <div className="px-8 pb-8 pt-0" style={{borderTop: '1px solid #E2E0DB'}}>
+                <div className="px-8 pb-8 pt-0" style={{borderTop: '1px solid #E8E8E8'}}>
                   <p className="mt-6" style={{color: '#2E2E2E', lineHeight: '1.8'}}>
                     {pillar.details}
                   </p>

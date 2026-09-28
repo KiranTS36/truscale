@@ -4,8 +4,9 @@ import { Navbar } from "./components/Navbar";
 import { HeroNew } from "./components/HeroNew";
 import { LogoMarquee } from "./components/LogoMarquee";
 import { ProblemSection, SolutionSection } from "./components/ProblemSolution";
+import { ResultsSection } from "./components/ResultsSection";
+import { TestimonialsSection, ProcessSection } from "./components/TestimonialsProcess";
 import { Team } from "./components/Team";
-import { Portfolio } from "./components/Portfolio";
 import { Contact } from "./components/Contact";
 import { Footer } from "./components/Footer";
 import { Toaster } from "./components/ui/sonner";
@@ -23,8 +24,10 @@ function App() {
           <SolutionSection />
         </div>
         <div id="results">
-          <Portfolio />
+          <ResultsSection />
         </div>
+        <TestimonialsSection />
+        <ProcessSection />
         <div id="team">
           <Team />
         </div>

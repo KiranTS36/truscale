@@ -48,25 +48,25 @@ html.lenis {
 
 @layer base {
   :root {
-    /* TruScale Brand Colors */
+    /* TruScale Brand Colors - Premium Positioning */
     --ts-blue: #2B4EFF;
     --ts-blue-dark: #1A3AE8;
     --ts-blue-light: #EAEEff;
     --ts-lime: #B8F000;
     --ts-lime-dark: #9ED800;
     
-    /* Backgrounds */
-    --ts-bg-light: #FAFAF8;
+    /* Backgrounds - Premium White */
+    --ts-bg-light: #FFFFFF;
     --ts-bg-dark: #0A0A0A;
     --ts-bg-dark-2: #141414;
     --ts-paper: #FFFFFF;
-    --ts-warm: #F2EFE9;
+    --ts-warm: #F7F7F7;
     
     /* Text Colors */
     --ts-body: #2E2E2E;
     --ts-sub: #6B6B6B;
     --ts-pale: #A8A8A8;
-    --ts-line: #E2E0DB;
+    --ts-line: #E8E8E8;
     
     /* Shadcn Variables */
     --background: 0 0% 98%;
@@ -215,7 +215,7 @@ html.lenis {
 }
 
 ::-webkit-scrollbar-track {
-  background: var(--ts-bg-light);
+  background: #FFFFFF;
 }
 
 ::-webkit-scrollbar-thumb {
