@@ -1,12 +1,5 @@
 // TruScale Mock Data - Mavan structure with Epicslope visual rhythm
 
-const portraitImages = [
-  "https://images.unsplash.com/photo-1563279004-a1dfc38cba96?crop=entropy&cs=srgb&fm=jpg&q=85",
-  "https://images.unsplash.com/photo-1779398261543-f67049f90415?crop=entropy&cs=srgb&fm=jpg&q=85",
-  "https://images.unsplash.com/photo-1556761175-b413da4baf72?crop=entropy&cs=srgb&fm=jpg&q=85",
-  "https://images.unsplash.com/photo-1541746972996-4e0b0f43e02a?crop=entropy&cs=srgb&fm=jpg&q=85"
-];
-
 const officeImages = [
   "https://images.unsplash.com/photo-1771652827413-03405ab1b8fb?crop=entropy&cs=srgb&fm=jpg&q=85",
   "https://images.unsplash.com/photo-1785170392017-bf995656f67e?crop=entropy&cs=srgb&fm=jpg&q=85",
@@ -178,7 +171,7 @@ export const teamData = {
       role: "Founder",
       category: "Leadership",
       background: "Ex-Growth, FableStreet",
-      image: portraitImages[0],
+      image: "/team/kiran-rathore.jpeg",
       bio: "Kiran has built and led growth systems across D2C, performance media, creative testing, and retention. He works closest to the revenue number and keeps strategy tied to weekly execution.",
       highlights: ["Scaled D2C growth programs", "Built creative testing systems", "Owned full-funnel P&L thinking"],
       expertFrom: ["FableStreet", "D2C", "Growth"]
@@ -189,7 +182,7 @@ export const teamData = {
       role: "Partner",
       category: "Leadership",
       background: "Ex-Growth, MamaEarth",
-      image: portraitImages[1],
+      image: "/team/abr-bharadwaj.jpeg",
       bio: "ABR brings deep operating experience across acquisition, funnel diagnosis, and high-velocity experimentation. He focuses on turning fragmented marketing efforts into one accountable growth engine.",
       highlights: ["Growth leadership at scale", "Performance media systems", "Experiment-led operating rhythm"],
       expertFrom: ["MamaEarth", "Acquisition", "Retention"]
@@ -200,7 +193,7 @@ export const teamData = {
       role: "Advisor",
       category: "Advisory",
       background: "Ex-CMO, Snapdeal",
-      image: portraitImages[2],
+      image: "/team/mayank-jain.jpeg",
       bio: "Mayank advises on brand, category growth, and leadership decision-making shaped by years of operating at scale. He helps the team pressure-test strategy from a CMO lens.",
       highlights: ["CMO-level growth strategy", "Marketplace scale experience", "Brand and performance alignment"],
       expertFrom: ["Snapdeal", "Brand", "Strategy"]
@@ -211,7 +204,7 @@ export const teamData = {
       role: "Advisor",
       category: "Advisory",
       background: "Ex-VP, OLX",
-      image: portraitImages[3],
+      image: "/team/mohit-sethi.jpeg",
       bio: "Mohit advises on growth operating models, monetization, and scaling teams through ambiguity. His lens is practical: fewer slides, sharper choices, faster loops.",
       highlights: ["VP-level operating experience", "Marketplace and consumer scale", "Monetization and growth strategy"],
       expertFrom: ["OLX", "Scale", "Monetization"]

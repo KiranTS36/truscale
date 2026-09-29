@@ -35,8 +35,8 @@ Create a single-page marketing agency website for TruScale with an Awwwards-leve
 
 ### Data/Content
 - Real client logos from `/app/frontend/public/logos`
-- Team names/backgrounds from existing TruScale content
-- Team photos are placeholder/stock imagery pending real photos from user
+- Real team portraits added for Kiran Rathore, ABR Bharadwaj, Mayank Jain, and Mohit Sethi
+- Official TruScale logo added to navigation and footer
 - Services and results use concise Mavan-style copy
 
 ## Verification Completed
@@ -66,7 +66,7 @@ Create a single-page marketing agency website for TruScale with an Awwwards-leve
 
 ## Backlog
 ### P0
-- Replace placeholder team portraits with real team photos when supplied
+- None currently
 
 ### P1
 - Add admin authentication and a private leads dashboard

@@ -52,7 +52,7 @@ export const NavbarMinimal = () => {
             className="text-2xl font-extrabold tracking-tight text-[#0A0A0A] transition-colors hover:text-[#3D5AFE]"
             data-testid="nav-logo-button"
           >
-            TruScale
+            <img src="/brand/truscale-logo.png" alt="TruScale" className="h-8 w-auto" />
           </button>
 
           <div className="hidden items-center gap-8 md:flex">

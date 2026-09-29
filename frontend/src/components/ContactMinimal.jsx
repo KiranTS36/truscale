@@ -181,7 +181,7 @@ export const FooterMinimal = () => {
       <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16 xl:px-24">
         <div className="flex flex-col gap-10 md:flex-row md:items-start md:justify-between">
           <div>
-            <div className="text-3xl font-extrabold tracking-tight text-[#0A0A0A]">TruScale</div>
+            <img src="/brand/truscale-logo.png" alt="TruScale" className="h-9 w-auto" />
             <div className="mt-2 text-sm text-[#667085]">Growth that compounds.</div>
           </div>
 
