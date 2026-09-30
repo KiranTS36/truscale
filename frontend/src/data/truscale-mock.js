@@ -8,7 +8,7 @@ const officeImages = [
 
 export const heroData = {
   badge: "Growth Marketing",
-  title: "Growth without the guesswork.",
+  title: "Not an agency. Your growth team.",
   subtitle: "We're the growth team you wish you had in-house.",
   description: "Strategy. Creative. Media. Analytics. One accountable team.",
   cta: "Work with us",
