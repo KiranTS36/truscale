@@ -16,7 +16,7 @@ Create a single-page marketing agency website for TruScale with an Awwwards-leve
 ## Current Implementation
 ### Frontend
 - React 19 + TailwindCSS + Framer Motion + Lenis smooth scrolling
-- Premium left-aligned hero with "Not an agency. Your growth team." headline, stats, and layered visual card
+- Premium left-aligned hero with "Grow like you have the right team behind you." headline, senior fractional growth team badge, stats, and layered visual card
 - Mavan-style content flow with redesigned narrative sections
 - Epicslope-inspired interactive Services list with expanding rows and sticky preview card
 - Mavan-inspired Team section with Leadership/Advisory filters and profile drawer

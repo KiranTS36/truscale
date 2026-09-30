@@ -7,10 +7,10 @@ const officeImages = [
 ];
 
 export const heroData = {
-  badge: "Growth Marketing",
-  title: "Not an agency. Your growth team.",
-  subtitle: "We're the growth team you wish you had in-house.",
-  description: "Strategy. Creative. Media. Analytics. One accountable team.",
+  badge: "A SENIOR FRACTIONAL GROWTH TEAM",
+  title: "Grow like you have the right team behind you.",
+  subtitle: "Senior growth experts who've done this before.",
+  description: "Senior growth experts who've done this before — plugged into your business, owning your outcomes, from day one.",
   cta: "Work with us",
   secondaryCta: "See our services",
   image: officeImages[0]

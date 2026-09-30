@@ -47,14 +47,10 @@ export const MinimalHero = () => {
               variants={item}
               className="max-w-5xl text-5xl font-black leading-[0.96] tracking-tight text-[#0A0A0A] sm:text-6xl md:text-7xl lg:text-7xl 2xl:text-8xl"
             >
-              Not an agency. <span className="lime-highlight">Your growth team.</span>
+              Grow like you have the <span className="lime-highlight">right team</span> behind you.
             </motion.h1>
 
-            <motion.p variants={item} className="mt-8 max-w-2xl text-xl font-medium leading-relaxed text-[#4A5568] sm:text-2xl">
-              {heroData.subtitle}
-            </motion.p>
-
-            <motion.p variants={item} className="mt-4 max-w-xl text-base leading-relaxed text-[#667085] sm:text-lg">
+            <motion.p variants={item} className="mt-8 max-w-2xl text-lg font-medium leading-relaxed text-[#4A5568] sm:text-xl">
               {heroData.description}
             </motion.p>
 
