@@ -31,7 +31,7 @@ export const ServicesEpicslope = () => {
             type="button"
             onClick={scrollToContact}
             data-testid="services-cta-button"
-            className="group inline-flex w-fit items-center rounded-full bg-[#0A0A0A] px-6 py-4 text-sm font-bold text-white transition-colors duration-300 hover:bg-[#3D5AFE]"
+            className="group inline-flex w-fit items-center rounded-sm bg-[#0A0A0A] px-6 py-4 text-sm font-bold text-white transition-colors duration-300 hover:bg-[#3D5AFE]"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -74,7 +74,7 @@ export const ServicesEpicslope = () => {
                     </span>
                     <motion.span
                       animate={{ rotate: isActive ? 45 : 0, backgroundColor: isActive ? '#AAFF00' : '#F2F4F7' }}
-                      className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-[#0A0A0A] transition-colors"
+                      className="flex h-11 w-11 shrink-0 items-center justify-center rounded-sm text-[#0A0A0A] transition-colors"
                     >
                       <Plus className="h-5 w-5" />
                     </motion.span>
@@ -95,13 +95,13 @@ export const ServicesEpicslope = () => {
                           </p>
                           <div className="flex flex-wrap gap-2">
                             {service.items.map((item) => (
-                              <span key={item} className="rounded-full border border-[#D0D5DD] bg-white px-3 py-1.5 text-xs font-semibold text-[#4A5568]">
+                              <span key={item} className="rounded-sm border border-[#D0D5DD] bg-white px-3 py-1.5 text-xs font-semibold text-[#4A5568]">
                                 {item}
                               </span>
                             ))}
                           </div>
                           <div className="flex items-center gap-3 text-sm font-bold text-[#0A0A0A]">
-                            <span className="h-2 w-2 rounded-full bg-[#AAFF00]" />
+                            <span className="h-2 w-2 rounded-sm bg-[#AAFF00]" />
                             {service.outcome}
                           </div>
                         </div>
@@ -133,7 +133,7 @@ export const ServicesEpicslope = () => {
                 >
                   <img src={activeService.image} alt={`${activeService.title} preview`} className="h-[520px] w-full object-cover" />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#0A0A0A]/70 via-[#0A0A0A]/10 to-transparent" />
-                  <div className="absolute left-6 top-6 rounded-full bg-[#AAFF00] px-4 py-2 text-xs font-black uppercase tracking-[0.2em] text-[#0A0A0A]">
+                  <div className="absolute left-6 top-6 rounded-sm bg-[#AAFF00] px-4 py-2 text-xs font-black uppercase tracking-[0.2em] text-[#0A0A0A]">
                     {activeService.eyebrow}
                   </div>
                   <div className="absolute bottom-6 left-6 right-6 rounded-[1.75rem] bg-white/92 p-7 backdrop-blur-xl">

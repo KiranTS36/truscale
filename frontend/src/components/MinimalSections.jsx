@@ -41,7 +41,7 @@ export const ResultsMinimal = () => {
             >
               <div className="mb-8 flex items-center justify-between gap-4">
                 <div className="text-xs font-bold uppercase tracking-[0.2em] text-[#667085]">{result.category}</div>
-                <div className="h-2.5 w-2.5 rounded-full bg-[#AAFF00]" />
+                <div className="h-2.5 w-2.5 rounded-sm bg-[#AAFF00]" />
               </div>
               <div className="text-5xl font-black tracking-tight text-[#3D5AFE] sm:text-6xl">{result.metric}</div>
               <div className="mt-5 text-xl font-bold text-[#0A0A0A]">{result.description}</div>
@@ -74,7 +74,7 @@ export const TestimonialsMinimal = () => {
               data-testid={`testimonial-card-${index + 1}`}
             >
               <div>
-                <div className="mb-8 flex h-12 w-12 items-center justify-center rounded-full bg-[#AAFF00] text-[#0A0A0A]">
+                <div className="mb-8 flex h-12 w-12 items-center justify-center rounded-sm bg-[#AAFF00] text-[#0A0A0A]">
                   <Quote className="h-5 w-5" />
                 </div>
                 <blockquote className="text-xl font-semibold leading-relaxed text-[#0A0A0A]">

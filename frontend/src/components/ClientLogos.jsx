@@ -32,7 +32,7 @@ export const ClientLogos = () => {
           viewport={{ once: true }}
           className="text-center"
         >
-          <div className="inline-block px-4 py-2 rounded-full text-sm font-medium mb-4" style={{
+          <div className="inline-block px-4 py-2 rounded-sm text-sm font-medium mb-4" style={{
             border: '1px solid #E5E5E5',
             color: '#666666'
           }}>

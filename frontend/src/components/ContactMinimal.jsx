@@ -67,7 +67,7 @@ export const ContactMinimal = () => {
 
           <div className="mt-12 space-y-6">
             <a href="mailto:kiran@adrecipes.com" data-testid="contact-email-link" className="group flex items-center gap-4 text-[#0A0A0A]">
-              <span className="flex h-12 w-12 items-center justify-center rounded-full bg-[#ECEFFE] text-[#3D5AFE] transition-colors group-hover:bg-[#AAFF00] group-hover:text-[#0A0A0A]">
+              <span className="flex h-12 w-12 items-center justify-center rounded-sm bg-[#ECEFFE] text-[#3D5AFE] transition-colors group-hover:bg-[#AAFF00] group-hover:text-[#0A0A0A]">
                 <Mail className="h-5 w-5" />
               </span>
               <span>
@@ -77,7 +77,7 @@ export const ContactMinimal = () => {
             </a>
 
             <a href="tel:+919811456892" data-testid="contact-phone-link" className="group flex items-center gap-4 text-[#0A0A0A]">
-              <span className="flex h-12 w-12 items-center justify-center rounded-full bg-[#ECEFFE] text-[#3D5AFE] transition-colors group-hover:bg-[#AAFF00] group-hover:text-[#0A0A0A]">
+              <span className="flex h-12 w-12 items-center justify-center rounded-sm bg-[#ECEFFE] text-[#3D5AFE] transition-colors group-hover:bg-[#AAFF00] group-hover:text-[#0A0A0A]">
                 <Phone className="h-5 w-5" />
               </span>
               <span>
@@ -87,7 +87,7 @@ export const ContactMinimal = () => {
             </a>
 
             <div className="flex items-center gap-4 text-[#0A0A0A]">
-              <span className="flex h-12 w-12 items-center justify-center rounded-full bg-[#ECEFFE] text-[#3D5AFE]">
+              <span className="flex h-12 w-12 items-center justify-center rounded-sm bg-[#ECEFFE] text-[#3D5AFE]">
                 <MapPin className="h-5 w-5" />
               </span>
               <span>
@@ -163,7 +163,7 @@ export const ContactMinimal = () => {
               type="submit"
               disabled={isSubmitting}
               data-testid="contact-form-submit-button"
-              className="group inline-flex w-full items-center justify-center rounded-full bg-[#3D5AFE] px-8 py-4 text-base font-bold text-white shadow-[0_18px_45px_rgba(61,90,254,0.22)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#2A46E2] disabled:cursor-not-allowed disabled:opacity-60 md:w-auto"
+              className="group inline-flex w-full items-center justify-center rounded-sm bg-[#3D5AFE] px-8 py-4 text-base font-bold text-white shadow-[0_18px_45px_rgba(61,90,254,0.22)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#2A46E2] disabled:cursor-not-allowed disabled:opacity-60 md:w-auto"
             >
               {isSubmitting ? 'Sending...' : 'Send message'}
               <ArrowRight className="ml-2 h-5 w-5 transition-transform duration-300 group-hover:translate-x-1" />

@@ -70,7 +70,7 @@ export const TeamMavan = () => {
                   type="button"
                   onClick={() => setActiveFilter(filter)}
                   data-testid={`team-filter-${filter.toLowerCase()}`}
-                  className={`rounded-full px-5 py-3 text-sm font-bold transition-all duration-300 ${isActive ? 'bg-[#0A0A0A] text-white shadow-[0_14px_35px_rgba(10,10,10,0.16)]' : 'border border-[#D0D5DD] bg-white text-[#667085] hover:border-[#3D5AFE] hover:text-[#3D5AFE]'}`}
+                  className={`rounded-sm px-5 py-3 text-sm font-bold transition-all duration-300 ${isActive ? 'bg-[#0A0A0A] text-white shadow-[0_14px_35px_rgba(10,10,10,0.16)]' : 'border border-[#D0D5DD] bg-white text-[#667085] hover:border-[#3D5AFE] hover:text-[#3D5AFE]'}`}
                 >
                   {filter}
                 </button>
@@ -110,7 +110,7 @@ export const TeamMavan = () => {
                       loading="lazy"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-[#0A0A0A]/45 via-transparent to-transparent" />
-                    <div className="absolute left-4 top-4 rounded-full bg-white/90 px-3 py-1 text-xs font-bold uppercase tracking-[0.16em] text-[#3D5AFE] backdrop-blur">
+                    <div className="absolute left-4 top-4 rounded-sm bg-white/90 px-3 py-1 text-xs font-bold uppercase tracking-[0.16em] text-[#3D5AFE] backdrop-blur">
                       {member.category}
                     </div>
                   </div>
@@ -122,7 +122,7 @@ export const TeamMavan = () => {
                           <h3 className="text-2xl font-bold tracking-tight text-[#0A0A0A] sm:text-3xl">{member.name}</h3>
                           <p className="mt-2 text-base font-semibold text-[#3D5AFE]">{member.role}</p>
                         </div>
-                        <div className="rounded-full bg-[#F2F4F7] p-3 text-[#0A0A0A] transition-colors duration-300 group-hover:bg-[#AAFF00]">
+                        <div className="rounded-sm bg-[#F2F4F7] p-3 text-[#0A0A0A] transition-colors duration-300 group-hover:bg-[#AAFF00]">
                           <ArrowUpRight className="h-5 w-5" />
                         </div>
                       </div>
@@ -131,7 +131,7 @@ export const TeamMavan = () => {
 
                     <div className="mt-8 flex flex-wrap gap-2">
                       {member.expertFrom.slice(0, 3).map((tag) => (
-                        <span key={tag} className="rounded-full bg-[#F2F4F7] px-3 py-1.5 text-xs font-semibold text-[#667085]">
+                        <span key={tag} className="rounded-sm bg-[#F2F4F7] px-3 py-1.5 text-xs font-semibold text-[#667085]">
                           {tag}
                         </span>
                       ))}
@@ -172,7 +172,7 @@ export const TeamMavan = () => {
                 type="button"
                 onClick={() => setSelectedMember(null)}
                 data-testid="team-drawer-close-button"
-                className="absolute right-5 top-5 z-10 rounded-full bg-white p-3 text-[#0A0A0A] shadow-lg transition-transform hover:scale-105"
+                className="absolute right-5 top-5 z-10 rounded-sm bg-white p-3 text-[#0A0A0A] shadow-lg transition-transform hover:scale-105"
                 aria-label="Close profile"
               >
                 <X className="h-5 w-5" />
@@ -182,7 +182,7 @@ export const TeamMavan = () => {
                 <img src={selectedMember.image} alt={`${selectedMember.name} portrait`} className="h-full w-full object-cover" />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#0A0A0A]/60 via-transparent to-transparent" />
                 <div className="absolute bottom-6 left-6 right-6">
-                  <div className="mb-4 inline-flex rounded-full bg-[#AAFF00] px-3 py-1.5 text-xs font-black uppercase tracking-[0.18em] text-[#0A0A0A]">
+                  <div className="mb-4 inline-flex rounded-sm bg-[#AAFF00] px-3 py-1.5 text-xs font-black uppercase tracking-[0.18em] text-[#0A0A0A]">
                     {selectedMember.category}
                   </div>
                   <h3 className="text-4xl font-extrabold tracking-tight text-white">{selectedMember.name}</h3>
@@ -205,7 +205,7 @@ export const TeamMavan = () => {
                   <div className="mt-4 space-y-3">
                     {selectedMember.highlights.map((highlight) => (
                       <div key={highlight} className="flex items-start gap-3 rounded-2xl border border-[#E4E7EC] p-4">
-                        <span className="mt-2 h-2 w-2 shrink-0 rounded-full bg-[#AAFF00]" />
+                        <span className="mt-2 h-2 w-2 shrink-0 rounded-sm bg-[#AAFF00]" />
                         <span className="text-sm font-semibold text-[#0A0A0A]">{highlight}</span>
                       </div>
                     ))}
@@ -216,7 +216,7 @@ export const TeamMavan = () => {
                   <div className="text-xs font-bold uppercase tracking-[0.2em] text-[#667085]">Expert from</div>
                   <div className="mt-4 flex flex-wrap gap-2">
                     {selectedMember.expertFrom.map((tag) => (
-                      <span key={tag} className="rounded-full bg-[#ECEFFE] px-4 py-2 text-sm font-bold text-[#3D5AFE]">
+                      <span key={tag} className="rounded-sm bg-[#ECEFFE] px-4 py-2 text-sm font-bold text-[#3D5AFE]">
                         {tag}
                       </span>
                     ))}
@@ -227,7 +227,7 @@ export const TeamMavan = () => {
                   type="button"
                   onClick={scrollToContact}
                   data-testid="team-drawer-contact-button"
-                  className="mt-10 inline-flex w-full items-center justify-center rounded-full bg-[#3D5AFE] px-6 py-4 text-base font-bold text-white transition-colors hover:bg-[#2A46E2]"
+                  className="mt-10 inline-flex w-full items-center justify-center rounded-sm bg-[#3D5AFE] px-6 py-4 text-base font-bold text-white transition-colors hover:bg-[#2A46E2]"
                 >
                   Talk to the team
                   <ArrowUpRight className="ml-2 h-5 w-5" />

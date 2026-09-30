@@ -65,7 +65,7 @@ export const NavbarMinimal = () => {
                 data-testid={`nav-link-${link.id}`}
               >
                 {link.label}
-                <span className="absolute -bottom-2 left-0 h-0.5 w-0 rounded-full bg-[#AAFF00] transition-all duration-300 group-hover:w-full" />
+                <span className="absolute -bottom-2 left-0 h-0.5 w-0 rounded-sm bg-[#AAFF00] transition-all duration-300 group-hover:w-full" />
               </button>
             ))}
           </div>
@@ -74,7 +74,7 @@ export const NavbarMinimal = () => {
             <button
               type="button"
               onClick={() => scrollToSection('contact')}
-              className="rounded-full bg-[#3D5AFE] px-5 py-3 text-sm font-bold text-white shadow-[0_12px_30px_rgba(61,90,254,0.2)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#2A46E2]"
+              className="rounded-sm bg-[#3D5AFE] px-5 py-3 text-sm font-bold text-white shadow-[0_12px_30px_rgba(61,90,254,0.2)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#2A46E2]"
               data-testid="nav-cta-button"
             >
               Book a call
@@ -116,7 +116,7 @@ export const NavbarMinimal = () => {
             <button
               type="button"
               onClick={() => scrollToSection('contact')}
-              className="w-full rounded-full bg-[#3D5AFE] px-5 py-3 text-sm font-bold text-white"
+              className="w-full rounded-sm bg-[#3D5AFE] px-5 py-3 text-sm font-bold text-white"
               data-testid="mobile-nav-cta-button"
             >
               Book a call

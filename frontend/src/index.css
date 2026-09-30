@@ -86,7 +86,7 @@ body {
     align-items: center;
     gap: 0.5rem;
     border: 1px solid var(--ts-border);
-    border-radius: 999px;
+    border-radius: 4px;
     padding: 0.45rem 0.85rem;
     color: var(--ts-muted);
     background: rgba(255, 255, 255, 0.82);
@@ -100,7 +100,7 @@ body {
     content: '';
     width: 0.45rem;
     height: 0.45rem;
-    border-radius: 999px;
+    border-radius: 4px;
     background: var(--ts-lime);
     box-shadow: 0 0 0 4px rgba(170, 255, 0, 0.2);
   }
@@ -166,7 +166,7 @@ body {
 
 ::-webkit-scrollbar-thumb {
   background: #3D5AFE;
-  border-radius: 999px;
+  border-radius: 4px;
   border: 2px solid #FFFFFF;
 }
 
