@@ -10,7 +10,7 @@ export const heroData = {
   badge: "A SENIOR FRACTIONAL GROWTH TEAM",
   title: "Grow like you have the right team behind you.",
   subtitle: "Senior growth experts who've done this before.",
-  description: "Senior growth experts who've done this before — plugged into your business, owning your outcomes, from day one.",
+  description: "Senior growth experts who've scaled D2C and B2C brands — plugged into your business, owning your outcomes, from day one.",
   cta: "Work with us",
   secondaryCta: "See our services",
   image: officeImages[0]
