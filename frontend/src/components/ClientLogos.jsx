@@ -24,21 +24,15 @@ export const ClientLogos = () => {
   const logos = [...clientLogos, ...clientLogos];
 
   return (
-    <section className="py-20" style={{backgroundColor: '#FFFFFF', borderTop: '1px solid #E5E5E5', borderBottom: '1px solid #E5E5E5'}}>
-      <div className="max-w-6xl mx-auto px-6 lg:px-12 mb-12">
+    <section className="py-10 sm:py-12" style={{backgroundColor: '#FFFFFF', borderTop: '1px solid #E5E5E5', borderBottom: '1px solid #E5E5E5'}}>
+      <div className="max-w-6xl mx-auto px-6 lg:px-12 mb-6">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           className="text-center"
         >
-          <div className="inline-block px-4 py-2 rounded-sm text-sm font-medium mb-4" style={{
-            border: '1px solid #E5E5E5',
-            color: '#666666'
-          }}>
-            Clients
-          </div>
-          <p className="text-sm" style={{color: '#999999', textTransform: 'uppercase', letterSpacing: '0.1em'}}>
+          <p className="text-xs font-semibold" style={{color: '#999999', textTransform: 'uppercase', letterSpacing: '0.14em'}}>
             Trusted by 20+ D2C and B2B brands
           </p>
         </motion.div>
@@ -47,7 +41,7 @@ export const ClientLogos = () => {
       <div className="relative overflow-hidden">
         <div className="flex">
           <motion.div
-            className="flex gap-16 items-center px-8"
+            className="flex gap-12 items-center px-6"
             animate={{
               x: [0, -50 * clientLogos.length * 8],
             }}
@@ -68,7 +62,7 @@ export const ClientLogos = () => {
                 <img
                   src={logo.src}
                   alt={logo.name}
-                  className="h-12 w-auto object-contain"
+                  className="h-10 w-auto object-contain"
                   style={{ maxWidth: '140px' }}
                 />
               </div>

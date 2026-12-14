@@ -20,7 +20,7 @@ Create a single-page marketing agency website for TruScale with an Awwwards-leve
 - Mavan-style content flow with redesigned narrative sections
 - Epicslope-inspired interactive Services list with expanding rows and sticky preview card
 - Mavan-inspired Team section with Leadership/Advisory filters and profile drawer
-- Client logo marquee using supplied brand logo files
+- Client logo marquee using supplied brand logo files with tightened spacing and no separate Clients badge
 - Results and Testimonials sections with premium cards
 - Contact form with success/error toast states
 - Analytics helper writes to MongoDB, pushes GA4-ready `dataLayer` events, and captures PostHog events when available
